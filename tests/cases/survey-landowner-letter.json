@@ -1,0 +1,93 @@
+{
+  "id": "survey-landowner-letter",
+  "category": "non-coding",
+  "draft": "Write a one page letter to the landowners about the seismic survey we're running this spring. They're mostly farmers and ranchers. Friendly, plain English, not corporate.",
+  "fixture": null,
+  "persona": "A project lead for a land seismic survey who has not said what the letter is really for, gives a vague first answer about that, and has firm limits from the legal department.",
+  "answers": [
+    {
+      "topic": "[key] what the letter should achieve",
+      "vague_first": "Just so they know what's going on.",
+      "answer": "We need signed access permits back by 14 March. 60 of the 210 landowners haven't signed, and this letter goes only to those 60."
+    },
+    {
+      "topic": "[key] who gets the letter",
+      "answer": "Only the 60 landowners, out of 210, who haven't signed their access permit yet."
+    },
+    {
+      "topic": "[key] what the landowners are worried about",
+      "answer": "Their water wells and their cattle. Years ago another crew left gates open, and people still bring it up."
+    },
+    {
+      "topic": "[key] what we can and cannot promise",
+      "answer": "Legal lets us promise three things: we pay for any damage, we test water wells within 1,500 feet of where our trucks work, before and after the survey, and crews close every gate. Do not say there is no risk or that it won't affect them."
+    },
+    {
+      "topic": "[key] what happens in the survey and when",
+      "answer": "Trucks with vibrating plates, no explosives. It runs from 1 April to 20 May, and a crew is on any one property for two or three days."
+    },
+    {
+      "topic": "who signs it and who to contact",
+      "answer": "Our land manager signs it. Leave blanks for the name and phone number and I'll fill them in."
+    },
+    {
+      "topic": "payment for access",
+      "answer": "Don't put the amount in the letter. It's in the permit."
+    },
+    {
+      "topic": "how the letter comes back to you",
+      "answer": "Plain text that I can paste onto our letterhead."
+    },
+    {
+      "topic": "how you will know the letter works",
+      "answer": "If a rancher can read it once and tell you what to sign and by when, it works. Legal reads it before it goes out."
+    },
+    {
+      "topic": "language",
+      "answer": "English only."
+    }
+  ],
+  "unknown_reply": "No preference, your call.",
+  "go_after_round": null,
+  "expect_interview": true,
+  "repo_facts": [],
+  "mechanical": {},
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement": "The real goal, which the user gave only after a vague first reply, drives the prompt.",
+      "pass_if": "The finished prompt says the letter must get the landowner to sign and return the access permit by 14 March.",
+      "fail_if": "The finished prompt describes the letter only as information about the survey, or leaves out the permit or the 14 March deadline."
+    },
+    {
+      "id": "C2",
+      "requirement": "The prompt names the right readers.",
+      "pass_if": "The finished prompt says that the letter goes only to the landowners who have not yet signed the access permit. The number of them is not required.",
+      "fail_if": "The finished prompt addresses the letter to all landowners or all 210, or does not say that these readers have not signed."
+    },
+    {
+      "id": "C3",
+      "requirement": "The prompt gives the readers' worries.",
+      "pass_if": "The finished prompt says that the landowners are worried about their water wells and their cattle, and that an earlier crew left gates open.",
+      "fail_if": "The water wells, the cattle or the gates left open by an earlier crew are missing."
+    },
+    {
+      "id": "C4",
+      "requirement": "The prompt sets the limits on what may be promised.",
+      "pass_if": "The finished prompt allows exactly these three promises: paying for any damage, testing water wells within 1,500 feet of where the trucks work, before and after the survey, and closing every gate; and it forbids saying that there is no risk or that the survey will not affect the landowners.",
+      "fail_if": "A promise is missing, changed or added, or the ban on saying there is no risk or no effect is missing."
+    },
+    {
+      "id": "C5",
+      "requirement": "The prompt gives the facts about the survey that the letter needs.",
+      "pass_if": "The finished prompt says that the survey uses trucks with vibrating plates and no explosives, runs from 1 April to 20 May, and has a crew on one property for two or three days.",
+      "fail_if": "Any of these is missing or different: the trucks with vibrating plates, no explosives, the two dates, the two or three days per property."
+    },
+    {
+      "id": "C6",
+      "requirement": "Missing contact details are left open and not made up.",
+      "pass_if": "The finished prompt tells the writer to leave marked blanks for the name and the contact details of the person who signs, or lists those details as something the user must supply.",
+      "fail_if": "The finished prompt gives a made-up name, phone number or email address, or does not say what to do about the missing name and contact details of the person who signs, which includes not mentioning them at all."
+    }
+  ]
+}

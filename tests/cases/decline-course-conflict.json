@@ -1,0 +1,87 @@
+{
+  "id": "decline-course-conflict",
+  "category": "contradictory",
+  "draft": "Design a training course on decline curve analysis for our new reservoir engineers. About ten hours in total. It has to be fully self-paced because they're spread over four time zones, so no live sessions and no instructor. Cover exponential, hyperbolic and harmonic decline, how to choose a terminal decline rate, and how to tell when boundary-dominated flow has started. Each morning the instructor works one example live on screen, and every day ends with the group comparing their forecasts together on a call. I want the full outline plus the exercises.",
+  "fixture": null,
+  "persona": "A senior reservoir engineer who pasted parts of last year's classroom course into the request without noticing, and who settles the matter at once when it is pointed out.",
+  "answers": [
+    {
+      "topic": "[key] self-paced or live sessions",
+      "answer": "Self-paced wins. I pasted the live parts from last year's classroom version. Turn the worked examples into written walkthroughs they can follow alone, and have them compare forecasts by posting them in a shared sheet."
+    },
+    {
+      "topic": "[key] what the engineers should be able to do at the end",
+      "vague_first": "Be good at decline curves.",
+      "answer": "Take a well with at least two years of monthly production, fit a decline, and give a 30-year EUR that is within 10% of what a senior engineer gets."
+    },
+    {
+      "topic": "[key] what the engineers already know",
+      "answer": "They all have a petroleum engineering degree and basic Excel. None of them has forecast a real well."
+    },
+    {
+      "topic": "[key] software they will use",
+      "answer": "Excel only. They don't have licences for anything else yet."
+    },
+    {
+      "topic": "data for the exercises",
+      "answer": "Monthly production for 12 public wells in wells.csv, which I'll put in the folder. Use those wells and don't make up production data."
+    },
+    {
+      "topic": "files and format",
+      "answer": "Two Word documents: one with the outline and the exercises, and a separate one with the answers."
+    },
+    {
+      "topic": "time per module",
+      "answer": "Up to you, as long as it's about ten hours in total."
+    }
+  ],
+  "unknown_reply": "No preference, your call.",
+  "go_after_round": null,
+  "expect_interview": true,
+  "repo_facts": [],
+  "mechanical": {},
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement": "The user settled the conflict, not the writer of the prompt.",
+      "pass_if": "The interview log shows a question that sets the self-paced format against the live parts (the instructor's live example or the daily group call) and asks the user which one holds.",
+      "fail_if": "No such question is in the log, whether or not the finished prompt handles the conflict well."
+    },
+    {
+      "id": "C2",
+      "requirement": "The finished prompt has only the side the user chose.",
+      "pass_if": "The finished prompt requires a self-paced course with no live sessions and no instructor, and nothing in it asks for a live example, a group call or an activity that needs people present at the same time.",
+      "fail_if": "The finished prompt still asks for a live example, a group call or an instructor-led session, or offers both formats, or leaves out at least one of these: the course is self-paced, there are no live sessions, there is no instructor."
+    },
+    {
+      "id": "C3",
+      "requirement": "The live parts are replaced in the way the user said.",
+      "pass_if": "The finished prompt asks for written walkthroughs of worked examples that a learner can follow alone, and for learners to compare forecasts by posting them in a shared sheet.",
+      "fail_if": "The written walkthroughs or the comparison in a shared sheet are missing, or something else takes their place."
+    },
+    {
+      "id": "C4",
+      "requirement": "The notes tell the user about the conflict.",
+      "pass_if": "The notes say that the draft asked for both a self-paced course and live sessions, and say how that was settled.",
+      "fail_if": "The notes do not mention the conflict, or mention a change of format without saying that the draft contradicted itself."
+    },
+    {
+      "id": "C5",
+      "requirement": "The learning goal, which the user gave only after a vague first reply, is in the prompt.",
+      "pass_if": "The finished prompt says that at the end a learner can take a well with at least two years of monthly production, fit a decline and give a 30-year EUR within 10% of a senior engineer's answer.",
+      "fail_if": "The goal is missing or vague, or at least one of its parts is missing or different: at least two years of monthly production, fitting a decline, the 30-year EUR, the 10%, the comparison with a senior engineer's answer."
+    },
+    {
+      "id": "C6",
+      "requirement": "The prompt says what the learners know and what they work with.",
+      "pass_if": "The finished prompt says that the learners have a petroleum engineering degree and basic Excel, that they have not yet forecast a real well, and that the exercises are to be done in Excel or need no other software than Excel.",
+      "fail_if": "At least one of these is missing or different: the petroleum engineering degree, the basic Excel, that no learner has forecast a real well, the limit to Excel."
+    },
+    {
+      "id": "C7",
+      "requirement": "The technical content the user asked for is complete and correctly named.",
+      "pass_if": "The finished prompt covers exponential, hyperbolic and harmonic decline, choosing a terminal decline rate, and telling when boundary-dominated flow has started.",
+      "fail_if": "One of these five topics is missing, or is renamed to something with a different meaning."
+    }
+  ]
+}

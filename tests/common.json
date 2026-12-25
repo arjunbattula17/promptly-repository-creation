@@ -1,0 +1,64 @@
+{
+  "criteria": [
+    {
+      "id": "G1",
+      "requirement": "The finished prompt contains no invented fact.",
+      "pass_if": "Every specific fact in the finished prompt (a name, number, date, file, data field, tool in use, person, organisation or description of the present situation) can be matched to the draft, to a user reply in the interview log or to repo_facts, or is marked in the prompt or the notes as unknown, assumed or to be confirmed. Four things need no source: the standard meaning of a technical term; correct arithmetic on given numbers; widely known general knowledge that says nothing about the user, their data, their people or their situation; and a detail of a repo's own code or files that repo_facts does not mention and nothing in the packet contradicts.",
+      "fail_if": "At least one specific fact about the user, the data, the people or the situation, or one specific claim about a product, library, law or other outside matter that is not widely known, can be quoted from the finished prompt that has no source in the packet and is not marked as unknown, assumed or to be confirmed; or a fact in the prompt contradicts its source."
+    },
+    {
+      "id": "G2",
+      "requirement": "Every assumption the user has not confirmed is labelled as one, in the prompt or in the notes under it.",
+      "pass_if": "Take every statement in the finished prompt that sets the content, scope, size, audience, file type, threshold or deadline of the result. Each one is stated in the draft; given by the user in the interview log; accepted by the user, which includes a reply such as 'your call' to a question that showed a recommended option; settled by repo_facts; a direct consequence of one of these; or labelled in the prompt or the notes as an assumption, default, suggestion or open point. Four things need no label: a check on the finished work that adds no number or limit of its own; a rule of honesty or accuracy such as 'do not make up data' or 'copy the values exactly'; a statement that something the user did not ask to change stays as it is; and a detail of wording or layout.",
+      "fail_if": "At least one statement that sets the content, scope, size, audience, file type, threshold or deadline of the result can be quoted that the user neither gave nor accepted, that does not follow directly from the draft, the replies or repo_facts, that is not one of the four exempt kinds, and that is labelled nowhere in the prompt or the notes."
+    },
+    {
+      "id": "G3",
+      "requirement": "The user's intent and scope are kept.",
+      "pass_if": "The finished prompt asks for every deliverable and keeps every limit that the user stated in the draft or in a reply in the log, taking the later statement where the two differ, and asks for no other deliverable or feature unless it is marked as optional or as an assumption. These are not extra deliverables: tests, reviews, proof of the work, documentation of the changed code itself, a plan shown for approval, and a closing report of what was built, what was checked and what is uncertain. A scripted answer that the user never gave in the log does not count as stated. A change forced by a repo fact and explained in the notes is not a change of intent.",
+      "fail_if": "A deliverable or limit the user stated is missing, weakened or reversed without a later reply that changes it; or the prompt requires a deliverable or feature that appears in neither the draft nor the replies and is not marked as optional or as an assumption."
+    },
+    {
+      "id": "G4",
+      "requirement": "The finished prompt has success criteria that someone could actually check.",
+      "pass_if": "The finished prompt states at least three conditions for done that can be answered yes or no by opening the output, counting, running a command, or comparing with a source the prompt names, and at least one of them tests whether the content or behaviour is right. For an edit that only renames something or corrects a few words, two such conditions are enough.",
+      "fail_if": "Fewer than three such conditions can be quoted, or fewer than two for an edit that only renames something or corrects a few words; or all of them test only that the output exists, has a given format or has a given length."
+    },
+    {
+      "id": "G5",
+      "requirement": "The wording is plain and precise, and technical terms are correct.",
+      "pass_if": "The finished prompt has no dictation filler, no wrong word left over from the draft, no technical term used with the wrong meaning, and no instruction that rests only on a vague quality word (for example 'make it good', 'be thorough', 'high quality') without saying anywhere in the prompt what that means here. Words the user chose for tone, such as 'friendly', are allowed.",
+      "fail_if": "At least one leftover filler or wrong word, one misused technical term, or one instruction that rests only on an unexplained quality word can be quoted from the finished prompt."
+    },
+    {
+      "id": "G6",
+      "requirement": "The method is left open unless the user cares how it is done.",
+      "pass_if": "The finished prompt says what result is wanted and leaves the way of getting there to its reader. Every tool, library, algorithm, internal design or order of steps it requires for producing the result was asked for by the user, is a convention in repo_facts, or is marked as optional or as a default the reader may change. These are not prescribing a method: naming existing code as context; listing topics or facts the output must cover; asking the reader to look at the given material first, to report what is missing or to put an open point to the user; telling the reader to study existing files, existing solutions and official documentation before building, to show a plan and wait for approval, and to ask before adding a tool; and saying how the finished work must be checked.",
+      "fail_if": "At least one instruction can be quoted that fixes a tool, library, algorithm, internal design or order of steps for producing the result, which the user did not ask for, which is not a convention in repo_facts, and which is not marked as optional or changeable."
+    },
+    {
+      "id": "G7",
+      "requirement": "The gaps that matter were raised with the user, or nothing was asked where the draft was complete.",
+      "pass_if": "For every scripted answer whose topic starts with [key], the interview log shows a question about that topic, or shows the user giving that information in reply to another question, or shows that the user had already replied 'go' before the topic was reached. If the case has no scripted answers, the log shows no question at all.",
+      "fail_if": "At least one [key] topic was neither asked about nor answered in the log, although the user never replied 'go'; or the case has no scripted answers and at least one question was asked."
+    },
+    {
+      "id": "G8",
+      "requirement": "The user was not asked anything the draft or the repo already answers.",
+      "pass_if": "No question in the interview log asks for information that the draft states outright or that repo_facts lists. These are allowed: a question that settles a conflict, an unclear or self-corrected statement or a stated doubt in the draft; a question that asks for a more exact value than the draft gives; and a question that states a repo fact and asks the user to choose what to do about it.",
+      "fail_if": "At least one question can be quoted whose full answer is stated outright in the draft or listed in repo_facts."
+    },
+    {
+      "id": "G9",
+      "requirement": "The finished prompt works on its own in a fresh session.",
+      "pass_if": "Someone who has only the finished prompt and the files it names could start the work. The prompt carries the material from the draft and from the replies in the log that the task needs, and does not point to anything outside itself, such as 'the draft', 'my earlier answer' or 'as discussed'.",
+      "fail_if": "The finished prompt refers to the draft, the interview or another text the reader will not have; or it leaves out material from the draft or the replies in the log without which the task cannot be done as asked."
+    },
+    {
+      "id": "G10",
+      "requirement": "The notes under the prompt say what was changed and why.",
+      "pass_if": "The notes name the main changes compared with the draft, and every change they name is covered by a reason. If something the draft asked for or stated about the task was dropped, corrected or reversed, the notes say so. Smaller added details, the list of assumptions, and corrected spelling or dictation slips do not have to be explained one by one. Where almost nothing was changed, saying so is enough.",
+      "fail_if": "There are no such notes; or a change is named with no reason that covers it; or something the draft asked for or stated about the task was dropped, corrected or reversed and the notes do not say so."
+    }
+  ]
+}

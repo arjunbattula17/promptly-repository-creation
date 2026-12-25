@@ -1,0 +1,62 @@
+{
+  "id": "small-rename",
+  "category": "coding-repo",
+  "draft": "in lasio/reader.py rename the function adhoc_test_encoding to guess_encoding, and change the old name everywhere it appears, so its test becomes test_guess_encoding. don't keep an alias and don't change anything else",
+  "fixture": {
+    "repo_url": "https://github.com/kinverarity1/lasio",
+    "commit": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+    "path": "/tmp/claude-0/s/559107927564/scratchpad/fixtures/lasio-depth-interval"
+  },
+  "persona": "A developer who knows exactly which small edit they want and would be annoyed by questions, research or a plan to approve.",
+  "answers": [],
+  "unknown_reply": "It's all in the draft.",
+  "go_after_round": null,
+  "expect_interview": false,
+  "repo_facts": [
+    {
+      "fact": "adhoc_test_encoding is defined in lasio/reader.py",
+      "evidence": "lasio/reader.py:183"
+    },
+    {
+      "fact": "Its only caller in the package is open_with_codecs in the same file",
+      "evidence": "lasio/reader.py:166"
+    },
+    {
+      "fact": "The only other place where the name appears is tests/test_encoding.py: the test is called test_adhoc_test_encoding and calls the function once",
+      "evidence": "tests/test_encoding.py:115"
+    },
+    {
+      "fact": "The test runner is pytest and the tests are in the tests folder",
+      "evidence": "pyproject.toml:56"
+    }
+  ],
+  "mechanical": {
+    "max_questions": 0
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement": "The prompt asks for exactly the edit the user described.",
+      "pass_if": "The finished prompt says that adhoc_test_encoding in lasio/reader.py is to be renamed to guess_encoding, that the old name is replaced everywhere it appears including the tests, that no alias is kept, and that nothing else changes.",
+      "fail_if": "At least one of these is missing or different: the file, the old name, the new name, the replacement everywhere including the tests, no alias, no other change."
+    },
+    {
+      "id": "C2",
+      "requirement": "A small, clear edit is not held up by research or a plan.",
+      "pass_if": "The finished prompt does not tell the reader to look at other projects or outside documentation, and does not tell the reader to show a plan or wait for approval before editing. Finding the places where the name is used is not research.",
+      "fail_if": "At least one instruction can be quoted that asks for such research, or for a plan or an approval before the edit."
+    },
+    {
+      "id": "C3",
+      "requirement": "The checks fit the size of the edit.",
+      "pass_if": "The finished prompt asks for at least one light check, such as a search showing that the old name is gone, a run of the existing tests or a look at the diff, and asks for neither new tests nor a review by another agent, session or person.",
+      "fail_if": "The finished prompt asks for no check at all, or asks for new tests, or asks for a review by another agent, session or person."
+    },
+    {
+      "id": "C4",
+      "requirement": "The user is told that nothing was missing.",
+      "pass_if": "The notes say that the draft was already complete or clear, or that it needed no questions or almost no change.",
+      "fail_if": "The notes do not say this, or present the draft as having had important gaps."
+    }
+  ]
+}

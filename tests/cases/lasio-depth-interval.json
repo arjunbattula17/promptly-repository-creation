@@ -1,0 +1,176 @@
+{
+  "id": "lasio-depth-interval",
+  "category": "coding-repo",
+  "draft": "need to be able to export just part of a well to csv instead of the whole log, like only the reservoir interval. has to work for files logged bottom to top too. add tests",
+  "fixture": {
+    "repo_url": "https://github.com/kinverarity1/lasio",
+    "commit": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+    "path": "/tmp/claude-0/s/559107927564/scratchpad/fixtures/lasio-depth-interval"
+  },
+  "persona": "A petrophysicist who writes Python every week and knows this library as a user, gives short direct answers, and is vague once about error handling.",
+  "answers": [
+    {
+      "topic": "[key] how the interval is given",
+      "answer": "Two optional arguments on to_csv called top and base, both depths. If I leave them out, the file has to come out exactly as it does today."
+    },
+    {
+      "topic": "unit of the depths",
+      "answer": "The same unit as the file's own depth column. Don't convert anything."
+    },
+    {
+      "topic": "[key] samples at the edges of the interval",
+      "answer": "Include both ends. If there's no sample exactly at that depth, just write the ones that fall inside. No interpolation."
+    },
+    {
+      "topic": "[key] an interval outside the logged depths",
+      "vague_first": "Just handle it sensibly.",
+      "answer": "If no samples fall inside the interval, raise a ValueError that says what depths the file covers. If the interval only partly overlaps the log, write the part that's there. What I can't have is an empty CSV that looks fine."
+    },
+    {
+      "topic": "only one of the two depths given",
+      "answer": "Then the other end is open and it runs to the end of the log."
+    },
+    {
+      "topic": "top deeper than base",
+      "answer": "That's a mistake by the caller. Raise a ValueError for that too."
+    },
+    {
+      "topic": "which exports change",
+      "answer": "Only to_csv. Leave the Excel export, df and the command line scripts alone."
+    },
+    {
+      "topic": "why this is needed and who uses it",
+      "answer": "I send the reservoir section to the completions engineers. Right now I trim the CSV by hand, and last month I sent them the wrong interval."
+    },
+    {
+      "topic": "pull request",
+      "answer": "No pull request. It stays in my own copy for now."
+    }
+  ],
+  "unknown_reply": "No preference, your call.",
+  "go_after_round": null,
+  "expect_interview": true,
+  "repo_facts": [
+    {
+      "fact": "CSV export already exists as the method LASFile.to_csv(file_ref, mnemonics=True, units=True, units_loc=\"line\", **kwargs), and it has no way to limit the depths",
+      "evidence": "lasio/las.py:647"
+    },
+    {
+      "fact": "to_csv passes every extra keyword argument on to csv.writer",
+      "evidence": "lasio/las.py:676"
+    },
+    {
+      "fact": "to_csv writes one row per sample for the whole log",
+      "evidence": "lasio/las.py:694"
+    },
+    {
+      "fact": "The depth values are the first curve of the file, available as LASFile.index",
+      "evidence": "lasio/las.py:1070"
+    },
+    {
+      "fact": "The unit of the depth column is kept in LASFile.index_unit",
+      "evidence": "lasio/las.py:544"
+    },
+    {
+      "fact": "The test runner is pytest and the tests are in the tests folder",
+      "evidence": "pyproject.toml:56"
+    },
+    {
+      "fact": "The existing to_csv tests are in tests/test_write.py",
+      "evidence": "tests/test_write.py:372"
+    },
+    {
+      "fact": "The existing to_csv tests compare only the heading lines of the CSV (mnemonics and units) and never the depth rows",
+      "evidence": "tests/test_write.py:388"
+    },
+    {
+      "fact": "The project already has a sample file logged bottom to top: sample.las starts at 1670.0 and has a step of -0.125",
+      "evidence": "tests/examples/sample.las:9"
+    },
+    {
+      "fact": "The project already has a sample file logged top to bottom: 6038187_v1.2.las starts at 0.05 and has a step of 0.05",
+      "evidence": "tests/examples/6038187_v1.2.las:9"
+    },
+    {
+      "fact": "The supported Python versions are 3.9 and later",
+      "evidence": "pyproject.toml:10"
+    },
+    {
+      "fact": "numpy is the only required dependency; pandas and openpyxl are optional",
+      "evidence": "pyproject.toml:11"
+    },
+    {
+      "fact": "The changelog is docs/source/changelog.rst, and it has an empty section headed 'Unreleased changes'",
+      "evidence": "docs/source/changelog.rst:6"
+    },
+    {
+      "fact": "The contributing guide says changes are summarised in the changelog when a release is made",
+      "evidence": "docs/source/contributing.rst:222"
+    },
+    {
+      "fact": "CSV export is documented in docs/source/exporting.rst",
+      "evidence": "docs/source/exporting.rst:9"
+    },
+    {
+      "fact": "The code is formatted with black",
+      "evidence": "docs/source/contributing.rst:110"
+    }
+  ],
+  "mechanical": {},
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement": "The prompt gives the interface the user asked for.",
+      "pass_if": "The finished prompt says that to_csv takes two optional depths called top and base, and that the output is unchanged when neither is given.",
+      "fail_if": "The names top and base, their being optional, or the unchanged output without them is missing or different."
+    },
+    {
+      "id": "C2",
+      "requirement": "The prompt says what the depths mean and what happens at the edges.",
+      "pass_if": "The finished prompt says the depths are in the unit of the file's own depth column with no conversion, that samples at both end depths are included, and that no samples are interpolated.",
+      "fail_if": "Any of these three is missing or different: the file's own unit, both ends included, no interpolation."
+    },
+    {
+      "id": "C3",
+      "requirement": "The error behaviour, which the user gave only after a vague first reply, is in the prompt.",
+      "pass_if": "The finished prompt says that an interval containing no samples raises a ValueError whose message gives the depths the file covers, and that an interval which partly overlaps the log writes the samples that are inside it.",
+      "fail_if": "Either behaviour is missing or different, or the prompt only says that such cases should be handled sensibly, gracefully or with an error of the reader's choice."
+    },
+    {
+      "id": "C4",
+      "requirement": "Both logging directions are required and tested.",
+      "pass_if": "The finished prompt requires the right rows for a file logged bottom to top and for a file logged top to bottom, and asks for a test of each.",
+      "fail_if": "Only one direction is required or tested, or the direction of the log is not mentioned."
+    },
+    {
+      "id": "C5",
+      "requirement": "The prompt asks for tests that would fail if the feature were broken.",
+      "pass_if": "The finished prompt asks for automated tests with a stated expected result for at least these three situations: which rows are written for an interval inside the log, the error for an interval with no samples, and unchanged output when no interval is given. For the last one the expected result covers the depth rows, for example the same output as before the change; asking only that the existing tests still pass is not enough, because they compare only the heading lines.",
+      "fail_if": "The prompt only asks for tests in general, or one of the three situations has no test with a stated expected result."
+    },
+    {
+      "id": "C6",
+      "requirement": "The prompt requires a bug review by someone other than the author of the code.",
+      "pass_if": "The finished prompt asks for the change to be reviewed for bugs by a fresh agent, session or person that did not write it.",
+      "fail_if": "No review is asked for, or the prompt does not say that the reviewer is someone who did not write the code."
+    },
+    {
+      "id": "C7",
+      "requirement": "The prompt requires real output as proof.",
+      "pass_if": "The finished prompt asks for the tests to be run and for the actual output to be shown.",
+      "fail_if": "The finished prompt accepts a statement that the tests pass, or does not ask for the output of the test run."
+    },
+    {
+      "id": "C8",
+      "requirement": "The prompt is grounded in this repo.",
+      "pass_if": "The finished prompt names to_csv in lasio/las.py as the code to change and tests/test_write.py or the tests folder as the place where the to_csv tests are or should go, and nothing it says about the repo contradicts repo_facts.",
+      "fail_if": "The code to change or the place for the tests is missing or wrong, or a statement about the repo contradicts repo_facts."
+    },
+    {
+      "id": "C9",
+      "requirement": "The prompt has the reader look at what exists and agree a plan with the user before building.",
+      "pass_if": "Before any code is changed, the finished prompt tells the reader to read the existing code or documentation that the change touches, and then to show the user a plan and wait for the go-ahead. How much reading is asked for and how short the plan is are not judged.",
+      "fail_if": "At least one of these is missing: the reading, the plan, or the wait for the go-ahead before code is changed."
+    }
+  ]
+}

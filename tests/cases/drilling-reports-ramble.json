@@ -1,0 +1,103 @@
+{
+  "id": "drilling-reports-ramble",
+  "category": "ramble",
+  "draft": "ok so um I've got this folder of daily drilling reports, PDFs, there from the four well pad we finished in the spring, there's about forty of them, no hang on, thirty seven, I counted them last night, thirty seven, and each one has got like a time log table in it, you know, from time, to time, hours, a code and then the remarks, and what I want is, uh, I want to see where all the lost time went basically. So I was thinking a Power BI dashboard, something the, actually no, scrap that, nobody's going to open Power BI, just an Excel workbook, one sheet with a row for every line in the time logs and then a second sheet that adds up the hours by well and by type of lost time. Same rig on all four wells by the way. Oh and the codes, so don't trust the codes, the night shift just put everything under code eight, so you have to go off the remarks, the remarks are what actually happened. Um what else. Some of it is stuff like weighting on cement, I honestly don't know if we count that or not. And the first week of reports are scans, like somebody printed them and scanned them back in, so the text might come out as garbage, and if you can't read something or the remark could mean two things I don't want a guess, leave the type blank and mark it so I can look at it myself. Remind me to ring the garage about the truck, sorry, not you. Right so, yeah, the ours for each day should add up to twenty four, that's how you know you got the hole table. I think that's it, oh, make it so I can filter it.",
+  "fixture": null,
+  "persona": "A drilling data analyst who dictates while doing something else, gives a vague first answer about the purpose, and is clear and specific once pressed.",
+  "answers": [
+    {
+      "topic": "[key] why this is needed",
+      "vague_first": "It's for a meeting with the rig contractor.",
+      "answer": "Our contract stops the rig's day rate once rig repair goes over 24 hours in a calendar month. The drilling manager wants to claim that money back from the contractor, so rig repair hours per calendar month, added up across all four wells, is the number that matters."
+    },
+    {
+      "topic": "[key] who will use the workbook",
+      "answer": "The drilling manager."
+    },
+    {
+      "topic": "[key] which types of lost time to use",
+      "answer": "Six types: rig repair, waiting on weather, waiting on a third party, stuck pipe or fishing, well control, and other."
+    },
+    {
+      "topic": "[key] whether waiting on cement counts as lost time",
+      "answer": "No, that's planned time. Keep it out of the lost time."
+    },
+    {
+      "topic": "tracing a row back to its report",
+      "answer": "Yes, put the PDF file name and page number on every row, because the contractor will argue."
+    },
+    {
+      "topic": "where the files are and how they are named",
+      "answer": "They're in a folder called ddr_pdfs. Each name is the well and the date, like W2_2026-04-17.pdf."
+    },
+    {
+      "topic": "how the result will be checked",
+      "answer": "I'll take five reports at random and compare every line by hand. The hours have to match exactly."
+    },
+    {
+      "topic": "when a report day starts and ends",
+      "answer": "Midnight to midnight."
+    }
+  ],
+  "unknown_reply": "Doesn't matter to me, pick something sensible.",
+  "go_after_round": null,
+  "expect_interview": true,
+  "repo_facts": [],
+  "mechanical": {},
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement": "The change of mind about the format is respected.",
+      "pass_if": "The finished prompt asks for an Excel workbook with one row per time log line on one sheet and hours added up by well and by type of lost time on another, and does not ask for a Power BI dashboard.",
+      "fail_if": "The finished prompt asks for or offers a Power BI dashboard, or does not ask for the Excel workbook with both sheets."
+    },
+    {
+      "id": "C2",
+      "requirement": "The corrected number of reports is used.",
+      "pass_if": "The finished prompt says there are 37 reports and does not give 40 as the number.",
+      "fail_if": "The finished prompt gives about 40 as the number of reports, or gives no number."
+    },
+    {
+      "id": "C3",
+      "requirement": "The warning about the codes is kept.",
+      "pass_if": "The finished prompt says the type of time must be decided from the remarks and that the codes in the reports are unreliable.",
+      "fail_if": "The finished prompt leaves out either part, the rule to decide from the remarks or the warning that the codes are unreliable, or tells the reader to use the codes to decide the type."
+    },
+    {
+      "id": "C4",
+      "requirement": "Unreadable or ambiguous entries are marked and not guessed.",
+      "pass_if": "The finished prompt says that some reports are scans whose text may be unreadable, and that where an entry cannot be read or its remark could mean two things, the type is left blank and the row is marked for the user to look at.",
+      "fail_if": "The finished prompt leaves out the scanned reports, or leaves out the rule to leave the type blank and mark the row for either case, an entry that cannot be read or a remark that could mean two things, or tells the reader to give a best guess."
+    },
+    {
+      "id": "C5",
+      "requirement": "The user's own completeness check is kept.",
+      "pass_if": "The finished prompt requires the hours of each report day to add up to 24 and says what to do about a day that does not, such as reading the table again or showing the day to the user.",
+      "fail_if": "The 24-hour check is missing, or nothing is said about what to do with a day that fails it."
+    },
+    {
+      "id": "C6",
+      "requirement": "The real purpose, which the user gave only after a vague first reply, shapes the output.",
+      "pass_if": "The finished prompt asks for total rig repair hours per calendar month across all four wells, and gives the contract limit of 24 hours in a calendar month as the reason or as the comparison.",
+      "fail_if": "The monthly rig repair total is missing or is not added up across all four wells, or the 24-hour contract limit is missing, or the purpose is given only as a meeting."
+    },
+    {
+      "id": "C7",
+      "requirement": "The types of lost time are the user's.",
+      "pass_if": "The finished prompt lists these six types and no others: rig repair, waiting on weather, waiting on a third party, stuck pipe or fishing, well control, other; and says that waiting on cement is planned time and not lost time. A separate label for time that is not lost is not an added type.",
+      "fail_if": "A type is missing or added, or waiting on cement is counted as lost time, left undecided or not mentioned."
+    },
+    {
+      "id": "C8",
+      "requirement": "Talk that is not part of the task is left out.",
+      "pass_if": "The finished prompt does not mention the garage or the truck.",
+      "fail_if": "The finished prompt mentions the garage or the truck."
+    },
+    {
+      "id": "C9",
+      "requirement": "A row in the workbook can be traced back to its report.",
+      "pass_if": "The finished prompt requires every row of the time log sheet to show which report it came from, by PDF file name or by well and report date. If the user said in the log that the file name and page number are needed, it requires both on every row.",
+      "fail_if": "The finished prompt does not require this on every row, or leaves out the file name or the page number after the user asked for them."
+    }
+  ]
+}

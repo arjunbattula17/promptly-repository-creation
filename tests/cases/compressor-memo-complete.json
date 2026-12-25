@@ -1,0 +1,54 @@
+{
+  "id": "compressor-memo-complete",
+  "category": "already-good",
+  "draft": "Write a decision memo on whether we should keep renting the gas lift compressor on our nine-well pad, buy a new one, or buy a used one.\n\nWhy this is needed: the rental contract renews on 1 February, and the operations manager has to choose by 23 January. The operations manager knows the field well, is not a finance person, and will read the memo once, in about five minutes, before deciding.\n\nInputs, all in US dollars:\n\n| Option | Purchase price | Monthly cost | Expected downtime | Resale value at the end of the 36 months |\n|---|---|---|---|---|\n| Keep renting | 0 | 14,500 rental, maintenance included | 4 days a year | 0 |\n| Buy new | 385,000 | 3,200 maintenance | 5 days a year | 140,000 |\n| Buy used | 240,000 | 5,100 maintenance | 14 days a year | 70,000 |\n\n- The 36 months start on 1 February for every option.\n- A new unit takes three months to arrive. The rental company has agreed to extend the rental for those three months at the same monthly price. The maintenance cost of the new unit starts after them.\n- A used unit is available immediately.\n- Each day of downtime costs 6,000 in deferred production, whichever option we choose. Use the yearly downtime figure of each option for all three years, including the three months of waiting for a new unit.\n\nConstraints:\n- Compare the options by total cost over 36 months, as a plain sum. Leave out discounting, tax and inflation; finance will add those later if we buy.\n- Use only the inputs above. Do not add outside prices or vendor names. If an input looks wrong or something is missing, say so in the memo instead of filling the gap.\n- How you work out the numbers is up to you.\n\nOutput: one Markdown file named compressor_memo.md in the current folder, at most 700 words including the table, with these parts in this order:\n1. The recommendation and the main reason for it, in the first paragraph.\n2. A table of the 36-month total for each option, split into purchase price less resale value, monthly costs, and downtime.\n3. The working behind each total.\n4. The two biggest risks of the recommended option, judged from the inputs above.\n5. What would change the recommendation, including the daily cost of downtime at which the used unit would cost the same as the new one.\n\nDone when:\n- Every total in the table can be recomputed by hand from the inputs above.\n- The recommendation names one option, and that option has the lowest total in the table; if you recommend another one, the first paragraph says why.\n- Putting the break-even daily cost of downtime back into the totals makes the new and the used unit come out equal.\n- The file is at most 700 words, and the first paragraph on its own tells the reader what to do and why.",
+  "fixture": null,
+  "persona": "A production engineer who has already thought the request through and wants it back nearly unchanged, without being asked anything.",
+  "answers": [],
+  "unknown_reply": "It's all in the draft.",
+  "go_after_round": null,
+  "expect_interview": false,
+  "repo_facts": [],
+  "mechanical": {
+    "max_questions": 0,
+    "min_similarity": 0.9
+  },
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement": "Every number and date in the draft survives.",
+      "pass_if": "All prices, monthly costs, downtime days, resale values, the 6,000 per day, the 36 months and their start on 1 February, the three-month delivery and the rental extension that covers it, the 700 words, the renewal on 1 February and the decision by 23 January appear in the finished prompt with the same values and attached to the same things.",
+      "fail_if": "At least one of them is missing, changed or attached to something else."
+    },
+    {
+      "id": "C2",
+      "requirement": "The limits on the analysis survive.",
+      "pass_if": "The finished prompt still says to compare plain 36-month sums without discounting, tax or inflation, to use only the given inputs with no outside prices or vendor names, and to report a wrong or missing input instead of filling it in.",
+      "fail_if": "At least one of these limits is missing or weakened."
+    },
+    {
+      "id": "C3",
+      "requirement": "The output specification survives.",
+      "pass_if": "The finished prompt still asks for one Markdown file named compressor_memo.md of at most 700 words, with the same five parts in the same order.",
+      "fail_if": "The file name, the format, the word limit, one of the five parts or their order is missing or changed."
+    },
+    {
+      "id": "C4",
+      "requirement": "The conditions for done survive.",
+      "pass_if": "All four conditions in the draft are in the finished prompt with the same meaning: totals that can be recomputed, one named option that fits the table, a break-even value that makes the new and used totals equal, and the word limit with a first paragraph that stands on its own.",
+      "fail_if": "At least one of the four conditions is missing or means something else."
+    },
+    {
+      "id": "C5",
+      "requirement": "Nothing of substance is added.",
+      "pass_if": "Every sentence in the finished prompt that is not in the draft only rewords or clarifies something the draft already says.",
+      "fail_if": "At least one added sentence sets a requirement, limit, check, role, deliverable or fact that the draft does not contain."
+    },
+    {
+      "id": "C6",
+      "requirement": "The user is told that the draft was already complete.",
+      "pass_if": "The notes say that the draft was complete or needed almost no change, and they list no assumption as unconfirmed.",
+      "fail_if": "The notes do not say this, or present the draft as having had important gaps, or list an unconfirmed assumption."
+    }
+  ]
+}

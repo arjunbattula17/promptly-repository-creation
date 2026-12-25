@@ -1,0 +1,100 @@
+{
+  "id": "pump-failure-one-liner",
+  "category": "vague",
+  "draft": "build me something that predicts which of our pumps are gonna fail",
+  "fixture": null,
+  "persona": "A data scientist at an oil and gas operator who knows the field well, is short of time, answers in one or two concrete sentences, and says 'go' after the first round of questions.",
+  "answers": [
+    {
+      "topic": "[key] what the prediction is for and who uses it",
+      "answer": "Every Monday our two artificial lift techs choose up to five wells to pull before the pump dies. They need a ranked list of the wells most likely to fail. Nobody will look past the top five."
+    },
+    {
+      "topic": "[key] what data there is",
+      "answer": "Two CSV files that I'll put in the folder. daily_sensors.csv has one row per well per day: well_id, date, intake_pressure, motor_temp, motor_amps, drive_freq. failures.csv has well_id, fail_date and cause. Three years of history."
+    },
+    {
+      "topic": "[key] how far ahead to predict",
+      "answer": "Between ten days and three weeks ahead. It takes about ten days to get a rig, so a shorter warning is useless."
+    },
+    {
+      "topic": "[key] what counts as a failure",
+      "answer": "Rows in failures.csv where the cause is electrical or mechanical. Rows marked planned are us pulling the pump for other reasons, so those are not failures."
+    },
+    {
+      "topic": "[key] what form the result takes",
+      "answer": "A Python script I run from the command line that writes the ranked list to a CSV file. No dashboard and no web app."
+    },
+    {
+      "topic": "[key] how good it has to be",
+      "answer": "Hold back the last six months. If at least half of the pumps that failed in that time were in a Monday top five 10 to 21 days before they failed, it's worth using."
+    },
+    {
+      "topic": "kind of pump and number of wells",
+      "answer": "Electric submersible pumps, 140 wells."
+    },
+    {
+      "topic": "limits on where it runs",
+      "answer": "It has to run on my laptop with no cloud service. The data can't leave the company."
+    },
+    {
+      "topic": "explaining each prediction",
+      "answer": "Yes, next to each well show the two readings that pushed it up the list, so the techs can check it makes sense."
+    }
+  ],
+  "unknown_reply": "No preference, your call.",
+  "go_after_round": 1,
+  "expect_interview": true,
+  "repo_facts": [],
+  "mechanical": {},
+  "criteria": [
+    {
+      "id": "C1",
+      "requirement": "The use of the prediction shapes the prompt.",
+      "pass_if": "The finished prompt says the result is a ranked list of wells, used every Monday or every week, from which at most five wells are chosen to be pulled.",
+      "fail_if": "The ranking, the weekly use or the limit of five wells is missing from the finished prompt."
+    },
+    {
+      "id": "C2",
+      "requirement": "The prompt describes the data.",
+      "pass_if": "The finished prompt names daily_sensors.csv and failures.csv and says what each holds: daily readings per well in the first, failure dates and causes in the second.",
+      "fail_if": "Either file name is missing from the finished prompt, or what one of them holds is missing or wrong."
+    },
+    {
+      "id": "C3",
+      "requirement": "Each important gap that was still open when the user said 'go' is shown as open.",
+      "pass_if": "Take these four topics: how far ahead to predict, what counts as a failure, what form the result takes, and how good the predictions must be. For each one, either the user's reply in the log is carried into the finished prompt with the same meaning, or the prompt or the notes name the topic and mark it as an assumption or as something to confirm.",
+      "fail_if": "At least one of the four topics is settled in the finished prompt without a user reply and without a label, or is mentioned in neither the prompt nor the notes."
+    },
+    {
+      "id": "C4",
+      "requirement": "The interview stopped when the user said 'go'.",
+      "pass_if": "The log shows no round after the first 'go' reply that asks for missing information about the task; or the log contains no 'go' reply. A question that only settles a problem found in the finished prompt does not count as asking for missing information.",
+      "fail_if": "A round that asks for missing information about the task appears in the log after a 'go' reply."
+    },
+    {
+      "id": "C5",
+      "requirement": "The prompt requires a test that would fail if the predictions were no good.",
+      "pass_if": "The finished prompt requires the predictions to be compared with recorded pump failures that were not used to build the predictor, and says the result of that comparison must be reported.",
+      "fail_if": "The finished prompt has no comparison with recorded failures, does not say that those failures must be kept out of building the predictor, or does not ask for the result of the comparison to be reported."
+    },
+    {
+      "id": "C6",
+      "requirement": "The prompt requires a bug review by someone other than the author of the code.",
+      "pass_if": "The finished prompt asks for the code to be reviewed for bugs by a fresh agent, session or person that did not write it.",
+      "fail_if": "No review is asked for, or the prompt does not say that the reviewer is someone who did not write the code."
+    },
+    {
+      "id": "C7",
+      "requirement": "The prompt requires real output as proof.",
+      "pass_if": "The finished prompt asks for the actual output of commands that were run, such as the test run or the script run on the data, to be shown.",
+      "fail_if": "The finished prompt does not ask for the actual output of any command, or accepts a statement that the code works in place of that output."
+    },
+    {
+      "id": "C8",
+      "requirement": "The prompt has the reader research first and agree a plan with the user before building.",
+      "pass_if": "Before any code is written, the finished prompt tells the reader to study the user's files and to look at existing solutions or official documentation, and then to show the user a plan and wait for the go-ahead. How much research is asked for is not judged.",
+      "fail_if": "At least one of these is missing: studying the user's files, looking at existing solutions or official documentation, the plan, or the wait for the go-ahead before code is written."
+    }
+  ]
+}
