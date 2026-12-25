@@ -43,10 +43,6 @@
   "read": "2026-12-25",
   "sha256": "c4d2c8819c535a9877ad17bf57089223cd60aa5c86110e1ffe674ed46aad7836"
  },
- "anthropic-eng-building-strong-safety-evaluations": {
-  "read": "2026-12-25",
-  "sha256": "37cbd2b2f86ac0793e910157ad80ddfbc4c0d80347fdc45a24051a2e5a536299"
- },
  "anthropic-eng-claude-code-auto-mode": {
   "read": "2026-12-25",
   "sha256": "a34aafcdfa5932184281c8f9f20556fcdd064a30812d68f0aad72be4af772a51"
@@ -130,10 +126,6 @@
  "anthropic-gh-frontend-design-skill": {
   "read": "2026-12-25",
   "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
- },
- "anthropic-gh-generate-test-cases": {
-  "read": "2026-12-25",
-  "sha256": "65873cbff5b13e2cbac6f00ab95792e7fcbcf00c8d0938e4ee9adb96584c226d"
  },
  "anthropic-gh-interactive-tutorial": {
   "read": "2026-12-25",
@@ -327,9 +319,25 @@
   "read": "2026-12-25",
   "sha256": "05238cc28802cbc3212ebea7d2b8da640349bc70c9866be3ac2363c6023e862d"
  },
- "dair-context-engineering": {
+ "claude-dev-code-review": {
   "read": "2026-12-25",
-  "sha256": "cffdea413561d5ee25c06d4aae9f4da04f1aaa08ca77bf21509013bc964998ef"
+  "sha256": "2a7b0b9b1af8a12ec3a990c44cb471b81b910fd2c1b81fcd3b2daceb48886850"
+ },
+ "claude-dev-opus-5-6": {
+  "read": "2026-12-25",
+  "sha256": "25860130265afa282335f6f2e6b6336e2f71a7c9ad142249e344fca167a43267"
+ },
+ "claude-dev-rethinking-best-practices": {
+  "read": "2026-12-25",
+  "sha256": "6f6b7318a895188c438b1d732b8d845e9b14fc533324246940066446df2a361c"
+ },
+ "claude-dev-unhobbling-harnesses": {
+  "read": "2026-12-25",
+  "sha256": "3aac07904691ddbdff3b575ef744b41ff4f85f2eab04ce9729b6903b2b154f2c"
+ },
+ "claude-dev-verification": {
+  "read": "2026-12-25",
+  "sha256": "34e94abf3032efd23a2ac13e22701dbd8bdfaf422f4d90687d95218dda02a9cc"
  },
  "dair-deep-research": {
   "read": "2026-12-25",
@@ -343,29 +351,17 @@
   "read": "2026-12-25",
   "sha256": "c89de399b831e5e66807baa78e40a569287b421acd2df60b0827b7b7881fb2c4"
  },
- "dair-prompt-chaining": {
-  "read": "2026-12-25",
-  "sha256": "4aef9332d53a80a8d9c016315e4c73fc8cf70a71c3e852e1b12f1500f4c9e816"
- },
- "dair-reasoning-models": {
-  "read": "2026-12-25",
-  "sha256": "14d09f8315d6f9f0d3e06d3a3f33482c557065ebe3f770954c62830022d75143"
- },
  "github-agent-tasks": {
   "read": "2026-12-25",
   "sha256": "4a0ac321927c34662f4aead85830b9c94f6b57cca8c50585f52b2d030a6f98a3"
- },
- "github-copilot-prompting": {
-  "read": "2026-12-25",
-  "sha256": "54965225013b0ca0e0f270ffa05bdc83761647cbc0a28a411170ed049a2bfb42"
  },
  "github-lean-agent-prompts": {
   "read": "2026-12-25",
   "sha256": "77d703c1267912fa05830e1876d9652021fa2c10d8d93f916e6425b833cb4da6"
  },
- "google-prompt-design-best-practices": {
+ "google-gemini-prompting-strategies": {
   "read": "2026-12-25",
-  "sha256": "105a8aa25157f9cf15fc913818fc6c6d0434e9c07d4cac3c27969c0a67a41c86"
+  "sha256": "2d0200c4994a54c90cbc839b91ddfa69ec0e0ef8b8da34fe05637bfb3fe9eb44"
  },
  "model-claude-effort": {
   "read": "2026-12-25",
@@ -403,21 +399,9 @@
   "read": "2026-12-25",
   "sha256": "6c4ca6d255845dc5b3c4399554cfeb63ede265ab6d173cc6862d4a9d48c67fc4"
  },
- "openai-codex-goals": {
-  "read": "2026-12-25",
-  "sha256": "ddadfdcb474b76d9a122b2adb8fd09fd4d0774d31a1f7070363bc111d41c7f82"
- },
  "openai-codex-prompting": {
   "read": "2026-12-25",
   "sha256": "44f18dfcb0405ad39edbddcbd46eb96f0a9020f6eac3fb836abb4298d5533b03"
- },
- "openai-evaluation-flywheel": {
-  "read": "2026-12-25",
-  "sha256": "23813d2bd33e7d0f41e1667064833730c8d648b351f71200122aefd6cced2baf"
- },
- "openai-gpt-5-prompting": {
-  "read": "2026-12-25",
-  "sha256": "5296330f36151718a35d9bca6f8850b1710c182890e2af9d301361635b91544f"
  },
  "openai-image-generation": {
   "read": "2026-12-25",
@@ -427,17 +411,93 @@
   "read": "2026-12-25",
   "sha256": "46ab314a29f12f15b38de180fc1b9aeb8022d4a501d2a91c23e19c8b70973b8a"
  },
+ "openai-prompt-engineering": {
+  "read": "2026-12-25",
+  "sha256": "f62db497dfceb6162ae9e694ee9fa9a6cf13ae02cfabfd585f0b12674d931271"
+ },
  "openai-prompt-regression-tests": {
   "read": "2026-12-25",
   "sha256": "bbf7ebbf44ae833e6ece73e7d1a5e50a5ff854c55e9db44e30a2dd0491877e39"
  },
+ "paper-agents-md": {
+  "read": "2026-12-25",
+  "sha256": "dff6a56d79bfd841f3ed93eca321a13b5f05e78cd70c12d9e758a43ac40255e9"
+ },
+ "paper-ambig-swe": {
+  "read": "2026-12-25",
+  "sha256": "f2a13f29e81e58b50bcd7d4c336f3f0ef41fdce8972f8d32f7fd15a228e15993"
+ },
+ "paper-ask-dont-tell": {
+  "read": "2026-12-25",
+  "sha256": "657d6e8653cbbcc55e6743ffe6d8c75e8ed87565f3f045747d9fa8c9fb5e0d8f"
+ },
+ "paper-baitbench": {
+  "read": "2026-12-25",
+  "sha256": "25afb3363ad86b82b2dd741c37452cea8117d6506cfa5c8eabe071b185371fb1"
+ },
+ "paper-cannot-self-correct": {
+  "read": "2026-12-25",
+  "sha256": "fa420054d36fa05d99e66a4015d25a724710353dc3ee7fd4fca2e68d0f3d8c57"
+ },
+ "paper-constraint-saturation": {
+  "read": "2026-12-25",
+  "sha256": "dc86184448418f606753e3829f3ccea909d400387a048ea6fdd3efd467e29bae"
+ },
+ "paper-context-not-craft": {
+  "read": "2026-12-25",
+  "sha256": "adcb1561e41504744b43858c9f128525ba5cc528a3981d6c6b3cdb8e51d0d7aa"
+ },
+ "paper-cot-reasoning-models": {
+  "read": "2026-12-25",
+  "sha256": "d960e83eb6c98acdfc21ad8a6805eef7ad051fb87036cff98e05c579c9858e06"
+ },
+ "paper-expert-personas": {
+  "read": "2026-12-25",
+  "sha256": "e854320b89ef56fd8a283b66c0ba4a3436ae41cb592ac46d877741c998b6d49d"
+ },
+ "paper-false-user-claims": {
+  "read": "2026-12-25",
+  "sha256": "4d0afb1db4f6d1a5732c7cbace9ff8b4587d1a9685c72bf03a0bc663dff5402f"
+ },
+ "paper-impossiblebench": {
+  "read": "2026-12-25",
+  "sha256": "978089ddb3bdc343c11fc4040d7ae808df7d254e84c8312e461b25aaace020d1"
+ },
+ "paper-is-that-clear": {
+  "read": "2026-12-25",
+  "sha256": "6912a674e48773a494003c640b985cca79479e6c66a48dba5ecbb4ddb289ac45"
+ },
+ "paper-lost-in-multi-turn": {
+  "read": "2026-12-25",
+  "sha256": "35a9cb56431da47dfbd81e007e3b9efa2a96703f0cba3e6b745662bac13a32b0"
+ },
+ "paper-overclaiming": {
+  "read": "2026-12-25",
+  "sha256": "49252a357fe9ccda544361eed0160c2f7d4cc734166e795a398dc43509a76f5b"
+ },
+ "paper-prompt-design-at-scale": {
+  "read": "2026-12-25",
+  "sha256": "8fd70670a195dc961dde2b3ff23e368e2433b6e17b366ea63b7c30bdd4eb1580"
+ },
+ "paper-self-other-labels": {
+  "read": "2026-12-25",
+  "sha256": "ae8ff601e78cbf4d6b816071bb156e8dd5ca865c60b04d8500bfe0b519a32f27"
+ },
+ "paper-senior-swe-bench": {
+  "read": "2026-12-25",
+  "sha256": "07c2fa8f3d75bf9d890ca55ba0e07b940ede4bc04a8854ba0fcc8eb2f7080919"
+ },
+ "paper-specbench": {
+  "read": "2026-12-25",
+  "sha256": "3d60492ba44dc10d136479dc9f32d787e753e1b355a0dfd6b497c9a0830252e1"
+ },
+ "paper-underspecified-prompts": {
+  "read": "2026-12-25",
+  "sha256": "da8bba098c7928c5c4ccbb0cf397d158f1c1271f0936a1d86b6362a2320b4693"
+ },
  "promptfoo-llm-judge": {
   "read": "2026-12-25",
   "sha256": "506c6b6ca4f172ddf92526ffebbd67001602fe61c28bf96b1026b5313888472a"
- },
- "speckit-analyze": {
-  "read": "2026-12-25",
-  "sha256": "05420213311d39ff49354718365b88d83942265202b8f7861cdce472b56b4967"
  },
  "speckit-checklist": {
   "read": "2026-12-25",

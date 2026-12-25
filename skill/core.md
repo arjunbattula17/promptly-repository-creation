@@ -29,6 +29,7 @@ Read on every run. Names in brackets are guides in `library/guides/` that the ru
 ## What done means
 
 - List conditions that a person could answer yes or no by opening the result, counting, running a command or comparing with a named source. At least one must test whether the content or behaviour is right, not only that a file exists. [anthropic-define-outcomes, anthropic-gh-writing-rubrics]
+- A metric alone invites shortcuts. Name the outcomes that would look fine and still be wrong. [claude-dev-rethinking-best-practices, paper-baitbench]
 - Use the user's own measure where they gave one. Turn "it works" into the case that would show it does not.
 - Name one concrete check rather than asking for general care. [anthropic-gh-prompt-audit]
 - For factual work, tie each claim to its source and say how gaps are shown. [anthropic-reduce-hallucinations]
@@ -45,7 +46,7 @@ Read on every run. Names in brackets are guides in `library/guides/` that the ru
 - A bug review by a fresh agent that did not write the code. It gets the requirements and the change, reports only problems that affect whether it works, and shows how each one happens. The author checks each finding and fixes the real ones.
 - The real output of the commands that were run. A statement that the tests pass is not proof.
 - No new failures compared with a run before the change. Do not demand a fully passing suite unless you know it passes now.
-- Never weaken, skip or delete a test to get a pass.
+- Never weaken, skip or delete a test to get a pass. If a test or a requirement looks wrong, stop and report it instead of working around it. [claude-dev-rethinking-best-practices, paper-impossiblebench]
 
 ## Building something: research, then a plan [User]
 
@@ -63,8 +64,11 @@ Then finish the job, settle small reversible details alone, and end with what wa
 This is the default target, in Claude Code, unless the user names another. These points apply to this model; for any other, open its guide.
 
 - Add a model-specific line only when the draft calls for it. Claude Code already has its own instructions. [model-claude-opus-5-6]
+- Hand over the whole job with a way to check it. Say what the full result includes and what to leave alone; ask for other work it notices to be listed, not done. [claude-dev-opus-5-6]
+- Point to the sketch, photo or drawing itself where there is one. Do not describe it in words. [claude-dev-opus-5-6]
+- It checks a lot by default. For a small fix, ask for the affected tests and one full run at the end, and no more. [claude-dev-opus-5-6]
 - It writes briefly. Where nothing may be left out, say that the reader will not see the sources. [model-claude-opus-5-6]
 - For a strict length limit, ask it to aim for about 70% of the maximum. Skip this when the limit is loose, and never add it to a draft that is already complete. [model-claude-opus-5-6]
-- For web pages and other visuals, ask outright for a polished look. [model-claude-opus-5-6]
+- For web pages and other visuals, ask outright for a polished look, and say who will see it. [model-claude-opus-5-6, claude-dev-opus-5-6]
 - Time estimates assume that the model does the work. If people will, say so. [model-claude-opus-5-6]
 - Thinking depth is set with the effort level, not with wording. Mention it under the prompt only if it matters. [model-claude-effort]

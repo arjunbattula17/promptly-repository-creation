@@ -86,6 +86,7 @@ def load_state():
 
 
 def save_state(state):
+    state = {name: entry for name, entry in state.items() if (GUIDES / f"{name}.md").exists()}
     STATE.write_text(json.dumps(state, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
@@ -94,7 +95,7 @@ def build_index(guides):
         "# Library index",
         "",
         f"{len(guides)} guides, one line each. Pick by what the draft asks for and open `library/guides/<name>.md`. "
-        "Usually two to five fit. A line that starts with a model name holds advice for that model only.",
+        "Usually two to five fit. A line with models in brackets holds advice or results for those models only.",
     ]
     for group in GROUPS:
         members = [(name, header) for name, (header, _) in guides.items() if header["group"] == group]
@@ -103,7 +104,7 @@ def build_index(guides):
         lines += ["", f"## {group}", ""]
         for name, header in members:
             models = f"[{header['models']}] " if header["scope"] == "model-specific" else ""
-            lines.append(f"- [{name}](guides/{name}.md): {models}{header['when']}")
+            lines.append(f"- {name}: {models}{header['when']}")
     return "\n".join(lines) + "\n"
 
 

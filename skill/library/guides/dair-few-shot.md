@@ -24,6 +24,6 @@ when: "Deciding whether to add examples, and choosing and ordering them"
 - If a multi-step reasoning task still fails, show the steps in the examples or break up the task instead of adding more answer-only examples. [Limitations of Few-shot Prompting]
 
 ## Watch out
-- Advice on balance differs: Google's prompt design guide says to match the real mix of classes (see google-prompt-design-best-practices).
+- Advice on balance differs: a Google Cloud prompt design notebook says to match the real mix of classes.
 - The balance and order rules come from https://www.promptingguide.ai/risks/biases. The skew effect was seen on one ambiguous sentence and did not appear on an easy one.
 - The finding that random labels still help is from Min et al. (2022) on older models. It is not a reason to use wrong labels.
