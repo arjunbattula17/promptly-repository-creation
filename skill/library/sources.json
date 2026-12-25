@@ -1,0 +1,474 @@
+{
+ "anthropic-adaptive-thinking": {
+  "read": "2026-12-25",
+  "sha256": "f275efe0da02a4aa60671a2ed168ec7d061b88f411d2876e586a32ae6a5d2b7f"
+ },
+ "anthropic-computer-use-tool": {
+  "read": "2026-12-25",
+  "sha256": "665aea604b6c92e7665a3015275e353829d5c4aa5cde0a5617521e9005c63604"
+ },
+ "anthropic-cost-and-intelligence": {
+  "read": "2026-12-25",
+  "sha256": "22429a40280c0844b7f30708661e06a78d02b9a485a69ce8985fc7c878d69215"
+ },
+ "anthropic-define-outcomes": {
+  "read": "2026-12-25",
+  "sha256": "78bfcefdc34d5f73d541ed4a9c23f81a5bca46adde74378fc89527eb1fa736f6"
+ },
+ "anthropic-define-success-and-evals": {
+  "read": "2026-12-25",
+  "sha256": "9f73aa06a00eedcd11e34b1306d171da8d7ce676ce5f60715795c24629afd9e8"
+ },
+ "anthropic-define-tools": {
+  "read": "2026-12-25",
+  "sha256": "9598bd2437cc98ab53ff457de0799dbf52509c7d55afee3d0b5e5ba9c0356b21"
+ },
+ "anthropic-eng-agents-judgment-calls": {
+  "read": "2026-12-25",
+  "sha256": "7111adf5df21fd0738a4dd32ecd9db362076d6785551192e5fcbd7012cf73bfa"
+ },
+ "anthropic-eng-ai-assistance-coding-skills": {
+  "read": "2026-12-25",
+  "sha256": "9ed7343f9baf0e8c826902678513ada55154cc1942ac46f2d3702e67fa93ee27"
+ },
+ "anthropic-eng-april-23-postmortem": {
+  "read": "2026-12-25",
+  "sha256": "5fe98658b8e982e414dcdb3eaccec7928e23174d3ce2bc078c3047135298ae66"
+ },
+ "anthropic-eng-building-c-compiler": {
+  "read": "2026-12-25",
+  "sha256": "6833908464e18871fe36927e0763ed28af282621929d4ca9042c72c5b78cb532"
+ },
+ "anthropic-eng-building-effective-agents": {
+  "read": "2026-12-25",
+  "sha256": "c4d2c8819c535a9877ad17bf57089223cd60aa5c86110e1ffe674ed46aad7836"
+ },
+ "anthropic-eng-building-strong-safety-evaluations": {
+  "read": "2026-12-25",
+  "sha256": "37cbd2b2f86ac0793e910157ad80ddfbc4c0d80347fdc45a24051a2e5a536299"
+ },
+ "anthropic-eng-claude-code-auto-mode": {
+  "read": "2026-12-25",
+  "sha256": "a34aafcdfa5932184281c8f9f20556fcdd064a30812d68f0aad72be4af772a51"
+ },
+ "anthropic-eng-claude-shaped-science": {
+  "read": "2026-12-25",
+  "sha256": "1c26a111ec14bf22d0c5ad49773243ed91ca376c9272db7f4643bc0a0d7f50c7"
+ },
+ "anthropic-eng-demystifying-evals-for-ai-agents": {
+  "read": "2026-12-25",
+  "sha256": "08db7d5bd4b4842773d2fdde4a2e3e9e81b76d11e46fd6a0a3eaefa00be02832"
+ },
+ "anthropic-eng-effective-context-engineering-for-ai-agents": {
+  "read": "2026-12-25",
+  "sha256": "e0f81a0ead6ab08097324e0d45512b2481bad3c7bf8c2e03a5cb210b40f0acd8"
+ },
+ "anthropic-eng-effective-harnesses-for-long-running-agents": {
+  "read": "2026-12-25",
+  "sha256": "8287bcc523326a12bcd011d7ca44e83c70f6a8cd1cf2643e112bf2b75771db3e"
+ },
+ "anthropic-eng-finding-logic-bugs": {
+  "read": "2026-12-25",
+  "sha256": "8a6471f0ef42e6538fbf0b7dcf59f2552280655f06dbc08fe28b6f50648762ac"
+ },
+ "anthropic-eng-harness-design-long-running-apps": {
+  "read": "2026-12-25",
+  "sha256": "60877ed98e969e409feb04b6fd9d41a3968ee7090e4bb25609b4cb8f17b4236b"
+ },
+ "anthropic-eng-long-running-claude": {
+  "read": "2026-12-25",
+  "sha256": "e7db282d106631fc35724e4e1714e84c66d676086b01f47123d91df6056a865c"
+ },
+ "anthropic-eng-multi-agent-research-system": {
+  "read": "2026-12-25",
+  "sha256": "672b7f9865e7c9e437d4f39107f9354e5db1dda3e6509208b75d35d0844a06fa"
+ },
+ "anthropic-eng-property-based-testing": {
+  "read": "2026-12-25",
+  "sha256": "f6f53c475653d3541de1db507bd6961f6367ae67c53bb77cf3d3aa6d1c149a5b"
+ },
+ "anthropic-eng-vibe-physics": {
+  "read": "2026-12-25",
+  "sha256": "9abdf12885ccf869166b2fc9f0aecc687c0c31bf45e270b61df75c19e8b2ef54"
+ },
+ "anthropic-eng-writing-tools-for-agents": {
+  "read": "2026-12-25",
+  "sha256": "d4c6544a1da9f16c5e46545cb4e4e85a794276d5c932dd16070b5ad4ba0aaa7d"
+ },
+ "anthropic-gh-adversarial-verifier": {
+  "read": "2026-12-25",
+  "sha256": "c032329e678bd434d8613281981b8df3a3b2fdce9a4a9946b70e5f25ace8d8ec"
+ },
+ "anthropic-gh-agent-system-prompts": {
+  "read": "2026-12-25",
+  "sha256": "1ff19915198d29998663c9a39b05ed033474b1563c4451ecfa1f56ff86f5383b"
+ },
+ "anthropic-gh-classification": {
+  "read": "2026-12-25",
+  "sha256": "2f63f05c9ab2bd6ecd5f59badb3575d1705ae914e1c8af234db3c700300e0a3b"
+ },
+ "anthropic-gh-code-review-command": {
+  "read": "2026-12-25",
+  "sha256": "d34e370429739fbe9894faf878c20699cd9a7ec916763441c2f6bcacf531a72e"
+ },
+ "anthropic-gh-doc-coauthoring": {
+  "read": "2026-12-25",
+  "sha256": "cd0264b9a26c10451f77abb162224a5f8fcc2b48f748a980cc3246e5a8dce0c0"
+ },
+ "anthropic-gh-eval-design": {
+  "read": "2026-12-25",
+  "sha256": "6ec511edf3dac1de681d67f7641ab3f870f21c5a28a94eda72dfd49464b9425f"
+ },
+ "anthropic-gh-feature-dev": {
+  "read": "2026-12-25",
+  "sha256": "f2cabd6cb1f2bdccd85c67d649486aae532504e83251b3659b7fd110c28d58da"
+ },
+ "anthropic-gh-find-prove-fix-review": {
+  "read": "2026-12-25",
+  "sha256": "f3bb7dddb25067dba3c67bdc34851ea3d9463fc48e5cfcf11af4cf36c5e77789"
+ },
+ "anthropic-gh-frontend-design-skill": {
+  "read": "2026-12-25",
+  "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+ },
+ "anthropic-gh-generate-test-cases": {
+  "read": "2026-12-25",
+  "sha256": "65873cbff5b13e2cbac6f00ab95792e7fcbcf00c8d0938e4ee9adb96584c226d"
+ },
+ "anthropic-gh-interactive-tutorial": {
+  "read": "2026-12-25",
+  "sha256": "a09a6a2ab66cb37d81a2cfd88899d132e7538fa4493b1bc1463b51c536f89fcb"
+ },
+ "anthropic-gh-metaprompt": {
+  "read": "2026-12-25",
+  "sha256": "08103a8cdeb1a495cc27f12eb0dcf6efbc2c6d7d60ebffa270941a1412278c77"
+ },
+ "anthropic-gh-opus-5-6-behavior": {
+  "read": "2026-12-25",
+  "sha256": "84f3eb73e66e1cacf170668c4622b6c2e539487ac5942e6de8358547c0c2c1c0"
+ },
+ "anthropic-gh-prompt-audit": {
+  "read": "2026-12-25",
+  "sha256": "4a3f1e4fdbfad9476de3af74fac3f6951cfb677f8abd8a8f6b26ea01cfb1a663"
+ },
+ "anthropic-gh-research-agent-prompts": {
+  "read": "2026-12-25",
+  "sha256": "17b30471b0f39a7cb14cb58bff62d5b1d95b6f5777e0dfeaae08b1e661fa1a0c"
+ },
+ "anthropic-gh-skill-creator": {
+  "read": "2026-12-25",
+  "sha256": "62f980d25df1602697d05dbd7659cf3c56f527ee760b336c407174c412a8b731"
+ },
+ "anthropic-gh-summarization": {
+  "read": "2026-12-25",
+  "sha256": "7a1c1bc522e5fdd144441c392dbdda4ff441f0e174de78e178304517a3ff2407"
+ },
+ "anthropic-gh-writing-rubrics": {
+  "read": "2026-12-25",
+  "sha256": "1aadb3abbbf7b90a7a8f61fb1a74b125ea12aeb75ade916c43d25741c18336dc"
+ },
+ "anthropic-increase-consistency": {
+  "read": "2026-12-25",
+  "sha256": "f39bce2833e573b91f4d06a14c9b66b9e58cbf1d79f3c393315e4c90318ecb07"
+ },
+ "anthropic-legal-summarization": {
+  "read": "2026-12-25",
+  "sha256": "b118565a57d364867b0641a37a9b740d080269b724fe6b4acfdf9521fdc3108f"
+ },
+ "anthropic-mitigate-jailbreaks": {
+  "read": "2026-12-25",
+  "sha256": "f2502c4b9067a889fbf6164ea9609915a4f200476a1c5e5b501c6b94c06c359f"
+ },
+ "anthropic-pdf-support": {
+  "read": "2026-12-25",
+  "sha256": "5736603f3b9a8284cb91fbae7013f3fca5f09c41d798240e8569d0c0ff6eff55"
+ },
+ "anthropic-prompting-best-practices": {
+  "read": "2026-12-25",
+  "sha256": "d0523d35dde974f7d6a355136487e67cf1839876df91926ece698e3b8dbd8b76"
+ },
+ "anthropic-reduce-hallucinations": {
+  "read": "2026-12-25",
+  "sha256": "5c716f42f25a9cb92134e550972957d09d60cbd489bec7df742c45915b25a92d"
+ },
+ "anthropic-refusal-categories": {
+  "read": "2026-12-25",
+  "sha256": "bf6e4e39262e1587a4253899c5d455472e6a22c74ff3ac55d1211f843d7cf70c"
+ },
+ "anthropic-skill-authoring": {
+  "read": "2026-12-25",
+  "sha256": "bbe17157b83963dbe16cc917d170614a927275f2e262e62440af4899012c5969"
+ },
+ "anthropic-vision": {
+  "read": "2026-12-25",
+  "sha256": "8c28a3a224ea3046b3b253c14eaff57e6b96215cef2c6df660815945a9982016"
+ },
+ "claude-blog-ai-native-sdlc-playbook": {
+  "read": "2026-12-25",
+  "sha256": "74ca2b638331d61aafa9c186be6f707e13ba6f2bede846659093c3e966ddf596"
+ },
+ "claude-blog-artifact-lifespan": {
+  "read": "2026-12-25",
+  "sha256": "d487595dd9f2458d06a1e090693c149c536a8a3bd5ef6da74a7a89c1b1be80cc"
+ },
+ "claude-blog-code-migration": {
+  "read": "2026-12-25",
+  "sha256": "8b4867d532a79c39073eb2854360d8b80afbe912160a6d7d29db1b0f09990955"
+ },
+ "claude-blog-cowork-prompt-examples": {
+  "read": "2026-12-25",
+  "sha256": "14b901f2ac06b7779682ac9b8a062d0352de394d2870d43cf7a6231a315f6ba9"
+ },
+ "claude-blog-design-designer": {
+  "read": "2026-12-25",
+  "sha256": "c8130049c5cdda63f2d1d39774b3ab93e5acd5bc7bcc0f14d7c28c5af08fb7a8"
+ },
+ "claude-blog-fable-5-cowork": {
+  "read": "2026-12-25",
+  "sha256": "cdc38474ca0fdafea242908e5335cf9c1cd9675d076a1ec20b6d1924736f8411"
+ },
+ "claude-blog-finance-narrative": {
+  "read": "2026-12-25",
+  "sha256": "42855413922474cbf6b7e6566ea1455bde478f8ab46a0ae3dfab51e40b87c4fc"
+ },
+ "claude-blog-finding-unknowns": {
+  "read": "2026-12-25",
+  "sha256": "7e8696d755ca96da23ca8a19b9779c65d558bf2395ecc2db8882f2c28b290dd3"
+ },
+ "claude-blog-fold-subagents": {
+  "read": "2026-12-25",
+  "sha256": "57d6bcde86353216bb0ae1227eea8fbd7ef59dacbf290b21e89d47cb0234891e"
+ },
+ "claude-blog-give-claude-context": {
+  "read": "2026-12-25",
+  "sha256": "5fa52c7debbd0f290c44d27057e6c0178410edfd71ca97d0137be1c9d79f5c7b"
+ },
+ "claude-blog-loops": {
+  "read": "2026-12-25",
+  "sha256": "ea7b5b02340feec12ad630bbb53bcddd433d3ad973f59860a2605cc7a6ef35dc"
+ },
+ "claude-blog-model-and-effort": {
+  "read": "2026-12-25",
+  "sha256": "018e6f03c71201709dcef96ed35bf64a1ffc3c3efa9173ef9b478b0c3c381106"
+ },
+ "claude-blog-multi-agent-when": {
+  "read": "2026-12-25",
+  "sha256": "ba3396ef35f43da24edf5a4862d74fce241cdaecc18369c747908dd1e61d2642"
+ },
+ "claude-blog-opus-5-5-knowledge-work": {
+  "read": "2026-12-25",
+  "sha256": "a8f5cd97abdaf1ae9ef5cd71d80333eb6fa21a5523159a8763e6d1028fa2f3f6"
+ },
+ "claude-blog-power-user-tips": {
+  "read": "2026-12-25",
+  "sha256": "888ef13c004a684b817c1d8e0d32871968a3c810e72ab26c4e3030237e304b64"
+ },
+ "claude-blog-prompt-engineering-2026": {
+  "read": "2026-12-25",
+  "sha256": "d8dc6bbcb532961e350bc8c37c06cde2b9be44f39d826bfa35b8703f1af068b0"
+ },
+ "claude-blog-secure-source-code": {
+  "read": "2026-12-25",
+  "sha256": "6cea2283095f3b0bd67eb453c0fb80322aa805c00e584a797208cd7c80e062be"
+ },
+ "claude-blog-self-service-analytics": {
+  "read": "2026-12-25",
+  "sha256": "f45bf057f5e05057e589f2f9f57264731839a3cc7e1f9fa45b30d2f0e2be8308"
+ },
+ "claude-blog-session-management": {
+  "read": "2026-12-25",
+  "sha256": "7e0e532320bd34d763576b11f133a06167cbde2dc091d529b4075b7198e75f0a"
+ },
+ "claude-blog-steering-claude-code": {
+  "read": "2026-12-25",
+  "sha256": "cebcc1a3a33aaf4c5cad13a2b1d109f3f4b959ef231f15600bacdb4df805f056"
+ },
+ "claude-blog-verification-loops": {
+  "read": "2026-12-25",
+  "sha256": "180214d3186239f68d1b3c6218a280720d985781e19d9b3cc6f4df6fb75d5d21"
+ },
+ "claude-code-best-practices": {
+  "read": "2026-12-25",
+  "sha256": "bdbad961bd5c95fc9c4efd434f62b124da4889050494ba384eaedf25850449ef"
+ },
+ "claude-code-goal": {
+  "read": "2026-12-25",
+  "sha256": "16313ed377340860ec002c14b86429354cf1e9dd8eff89333934a6614b6d7a0f"
+ },
+ "claude-code-headless": {
+  "read": "2026-12-25",
+  "sha256": "1143cc23e64c827ea364690d08afc90d8dd6c6a65625faa40e0117ca5be12277"
+ },
+ "claude-code-memory": {
+  "read": "2026-12-25",
+  "sha256": "f129ecc90ae4bf1da0fd54296b0acd63f5c23e4ec94d0ecf809e08c8c119b498"
+ },
+ "claude-code-permission-modes": {
+  "read": "2026-12-25",
+  "sha256": "f62f1899bea07b50b8081289641fe1e52bf5dd67fcf3974e1585a53f8a25f3cc"
+ },
+ "claude-code-prompt-library": {
+  "read": "2026-12-25",
+  "sha256": "8b09ef2240d55a0f776fe8943d7a3fcb170a1a6dbe5e0b8e72beb738c692e641"
+ },
+ "claude-code-review-local": {
+  "read": "2026-12-25",
+  "sha256": "30c574bc56f946cb45848a90a19af4ced8adae845efd84e7ac3878413b014eea"
+ },
+ "claude-code-skills": {
+  "read": "2026-12-25",
+  "sha256": "7e0c6d389e8ea96ad997f8b40c0bdc78ae73b4f47e14310f0dc9b3534c5512d4"
+ },
+ "claude-code-sub-agents": {
+  "read": "2026-12-25",
+  "sha256": "f485d699649a1e8ee1cceaf5614a1648d178283980a3666f0f1649afa5e9e2c7"
+ },
+ "claude-code-workflows": {
+  "read": "2026-12-25",
+  "sha256": "05238cc28802cbc3212ebea7d2b8da640349bc70c9866be3ac2363c6023e862d"
+ },
+ "dair-context-engineering": {
+  "read": "2026-12-25",
+  "sha256": "cffdea413561d5ee25c06d4aae9f4da04f1aaa08ca77bf21509013bc964998ef"
+ },
+ "dair-deep-research": {
+  "read": "2026-12-25",
+  "sha256": "2d8d2056be906e4173109084a8955b2feefdf35e4085d88e7dd46e1b32668c96"
+ },
+ "dair-few-shot": {
+  "read": "2026-12-25",
+  "sha256": "91c41f43a41dae7d861d5deab9bbdf8765edb7d3d831ece580e78b51280dd711"
+ },
+ "dair-general-tips": {
+  "read": "2026-12-25",
+  "sha256": "c89de399b831e5e66807baa78e40a569287b421acd2df60b0827b7b7881fb2c4"
+ },
+ "dair-prompt-chaining": {
+  "read": "2026-12-25",
+  "sha256": "4aef9332d53a80a8d9c016315e4c73fc8cf70a71c3e852e1b12f1500f4c9e816"
+ },
+ "dair-reasoning-models": {
+  "read": "2026-12-25",
+  "sha256": "14d09f8315d6f9f0d3e06d3a3f33482c557065ebe3f770954c62830022d75143"
+ },
+ "github-agent-tasks": {
+  "read": "2026-12-25",
+  "sha256": "4a0ac321927c34662f4aead85830b9c94f6b57cca8c50585f52b2d030a6f98a3"
+ },
+ "github-copilot-prompting": {
+  "read": "2026-12-25",
+  "sha256": "54965225013b0ca0e0f270ffa05bdc83761647cbc0a28a411170ed049a2bfb42"
+ },
+ "github-lean-agent-prompts": {
+  "read": "2026-12-25",
+  "sha256": "77d703c1267912fa05830e1876d9652021fa2c10d8d93f916e6425b833cb4da6"
+ },
+ "google-prompt-design-best-practices": {
+  "read": "2026-12-25",
+  "sha256": "105a8aa25157f9cf15fc913818fc6c6d0434e9c07d4cac3c27969c0a67a41c86"
+ },
+ "model-claude-effort": {
+  "read": "2026-12-25",
+  "sha256": "72fe2bbb8152223f7a3eca8818173c723a9590703d55c57016e00ab4fc556dae"
+ },
+ "model-claude-fable-5-2": {
+  "read": "2026-12-25",
+  "sha256": "a4cbf5273871f965a1da2d868b1455ea2bfd9047c375ee835999285366e83c37"
+ },
+ "model-claude-haiku-5-5": {
+  "read": "2026-12-25",
+  "sha256": "4cadac843dd0829441a99304464c3122bd0f8e58d3cdb7e84eb0c0381d149a67"
+ },
+ "model-claude-opus-5": {
+  "read": "2026-12-25",
+  "sha256": "f3ddf555839b3947b4466c7ff3dd01f3098b23dabd614801e1c6b9654b2b1f97"
+ },
+ "model-claude-opus-5-5": {
+  "read": "2026-12-25",
+  "sha256": "2bd50e24b24c17b09398bafdcbc70ab598ebd2141c455bf3a5ae93c004d0773b"
+ },
+ "model-claude-opus-5-6": {
+  "read": "2026-12-25",
+  "sha256": "114027cda08abda322696d79e415ec6ae5b34b7e9867e28ebbc4e084d3fe1d8b"
+ },
+ "model-claude-sonnet-5-6": {
+  "read": "2026-12-25",
+  "sha256": "a1b4eba474986530e074d2ac25889443543d6d67001acb6c499d59c3bb474ce2"
+ },
+ "openai-chatgpt-everyday-prompting": {
+  "read": "2026-12-25",
+  "sha256": "d0bb34e1aad6365e7f9c8c4a72fac6156793aadb2d3657331bf03c7a018aa6be"
+ },
+ "openai-codex-execplans": {
+  "read": "2026-12-25",
+  "sha256": "6c4ca6d255845dc5b3c4399554cfeb63ede265ab6d173cc6862d4a9d48c67fc4"
+ },
+ "openai-codex-goals": {
+  "read": "2026-12-25",
+  "sha256": "ddadfdcb474b76d9a122b2adb8fd09fd4d0774d31a1f7070363bc111d41c7f82"
+ },
+ "openai-codex-prompting": {
+  "read": "2026-12-25",
+  "sha256": "44f18dfcb0405ad39edbddcbd46eb96f0a9020f6eac3fb836abb4298d5533b03"
+ },
+ "openai-evaluation-flywheel": {
+  "read": "2026-12-25",
+  "sha256": "23813d2bd33e7d0f41e1667064833730c8d648b351f71200122aefd6cced2baf"
+ },
+ "openai-gpt-5-prompting": {
+  "read": "2026-12-25",
+  "sha256": "5296330f36151718a35d9bca6f8850b1710c182890e2af9d301361635b91544f"
+ },
+ "openai-image-generation": {
+  "read": "2026-12-25",
+  "sha256": "8a578ca87e7ceabc916c468a95ffcd5ca2b7fd84dc952589a9e0f06f95994bcb"
+ },
+ "openai-prompt-checkers": {
+  "read": "2026-12-25",
+  "sha256": "46ab314a29f12f15b38de180fc1b9aeb8022d4a501d2a91c23e19c8b70973b8a"
+ },
+ "openai-prompt-regression-tests": {
+  "read": "2026-12-25",
+  "sha256": "bbf7ebbf44ae833e6ece73e7d1a5e50a5ff854c55e9db44e30a2dd0491877e39"
+ },
+ "promptfoo-llm-judge": {
+  "read": "2026-12-25",
+  "sha256": "506c6b6ca4f172ddf92526ffebbd67001602fe61c28bf96b1026b5313888472a"
+ },
+ "speckit-analyze": {
+  "read": "2026-12-25",
+  "sha256": "05420213311d39ff49354718365b88d83942265202b8f7861cdce472b56b4967"
+ },
+ "speckit-checklist": {
+  "read": "2026-12-25",
+  "sha256": "782e87c5188faa3a3f6a4cfa7366c991c3d2689c8e1b146f4b654c0bb8399f63"
+ },
+ "speckit-clarify": {
+  "read": "2026-12-25",
+  "sha256": "1c60e9ce2953d2149102634b27241fc948927b9d34cf5be25b926931573f2661"
+ },
+ "speckit-specify": {
+  "read": "2026-12-25",
+  "sha256": "c70420eed812df64fb540919992fd8b2b8e9bd91e881ef8c6c6e8f6028fab0b5"
+ },
+ "vscode-agent-best-practices": {
+  "read": "2026-12-25",
+  "sha256": "4cebcc3f41e1ad5666816bee58edb86753f10c8291ee3f8055f9ad2380f81d79"
+ },
+ "vscode-agent-recovery": {
+  "read": "2026-12-25",
+  "sha256": "d8c27431c7404efcdf20e65d86a745746a428a0afd8cd4ca172bf325448bc6ec"
+ },
+ "vscode-bug-fix": {
+  "read": "2026-12-25",
+  "sha256": "8f584225cda11ce41b5d0f5cf7ce4329e64d70b60e34501820a10f309b59179a"
+ },
+ "vscode-refactor": {
+  "read": "2026-12-25",
+  "sha256": "a0246d0ec6d936af43ca1efdaf4cc1b97603cb9c78a03383e4593867ae328bae"
+ },
+ "vscode-tests": {
+  "read": "2026-12-25",
+  "sha256": "46775daee822470fd34af03b91c737a5ef6ff6292707986bef238bdcbebbc34c"
+ }
+}

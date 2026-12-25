@@ -323,7 +323,7 @@ def process_checks(case, result, skill_path):
         if call["name"] in ("Read", "Bash", "Grep", "Glob"):
             read_core |= "core.md" in text
             read_index |= "index.md" in text
-            opened |= {s for s in slugs if f"{s}.md" in text}
+            opened |= {s for s in slugs if f"{s}.md" in text or ("guides" in text and re.search(rf"(?<![\w-]){re.escape(s)}(?![\w-])", text))}
     named, rest = set(), notes
     for slug in slugs:
         if re.search(rf"(?<![\w-]){re.escape(slug)}(?![\w-])", rest):
