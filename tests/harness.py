@@ -337,9 +337,8 @@ def split_reply(final):
     return body, "\n".join(lines[:start] + lines[end + 1 :]).strip(), len(blocks), unclosed
 
 
-def word_phrases(text):
-    words = re.findall(r"[\w'.-]+", text.lower())
-    return {tuple(words[i : i + 4]) for i in range(len(words) - 3)}
+def vocabulary(text):
+    return {word for word in re.findall(r"[\w'.-]+", text.lower()) if len(word) > 3}
 
 
 def process_checks(case, result, skill_path):
@@ -359,8 +358,8 @@ def process_checks(case, result, skill_path):
             named.add(slug)
             rest = re.sub(rf"(?<![\w-]){re.escape(slug)}(?![\w-])", "", rest)
     agents = [c for c in result["tool_calls"] if c["name"] in ("Agent", "Task") and not c["sub"]]
-    phrases = word_phrases(prompt)
-    handed_over = any(phrases and len(phrases & word_phrases(str(c["input"].get("prompt", "")))) >= len(phrases) / 2 for c in agents)
+    words = vocabulary(prompt)
+    handed_over = any(words and len(words & vocabulary(str(c["input"].get("prompt", "")))) >= len(words) * 0.7 for c in agents)
     asked = sum(len(r["items"]) for r in result["interview"])
     checks = {
         "P1 session finished without an error": not result["error"],
