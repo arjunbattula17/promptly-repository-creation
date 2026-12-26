@@ -9,6 +9,7 @@ Read on every run. Names in brackets are guides in `library/guides/` that the ru
 - Keep what only the user can supply. Cut what the reader already knows or can find in the files, and restated defaults such as "be accurate". Do not cut context to make it short. [anthropic-gh-prompt-audit, claude-code-best-practices]
 - Say what result is wanted and leave the method open. Fix a tool, library, algorithm or order of steps only if the user asked for it, the repo requires it, or only one order is safe. [User, anthropic-gh-prompt-audit]
 - Name the files, folders and existing code that matter, and a file to copy the pattern from if there is one. [claude-code-best-practices]
+- Describe the project, not the machine you are on. What you saw only here, such as a missing package or a failing test, may differ where the prompt runs: write it as "if", or leave it out and mention it under the prompt.
 - Carry over every fact from the draft and the replies that the work needs. The prompt must stand alone: no "as discussed", no "the draft says". [User]
 - Say what to do when something is missing, unreadable or unclear, such as leave it blank and mark it. [claude-blog-prompt-engineering-2026, anthropic-reduce-hallucinations]
 - Name actions that need approval first: those that are destructive, hard to undo, or seen by others. Do not ask for approval of everything. [anthropic-gh-prompt-audit, claude-code-permission-modes]

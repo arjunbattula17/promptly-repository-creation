@@ -505,16 +505,32 @@ def checked_votes(packet, criterion, grades, source):
     return votes, bad
 
 
+def file_under_right_packet(entries, sources):
+    moved = []
+    for entry in entries:
+        quotes = [q for v in entry["verdicts"] for q in map(squash, v.get("quotes", [])) if len(q) >= SHORTEST_QUOTE]
+        if not quotes:
+            continue
+        fit = {packet: sum(q in text for q in quotes) / len(quotes) for packet, text in sources.items()}
+        matches = [packet for packet, share in fit.items() if share >= 0.9]
+        if fit.get(entry["packet"], 0) < 0.5 and len(matches) == 1:
+            moved.append(f"{entry['grader']}: {entry['packet']} -> {matches[0]}")
+            entry["packet"] = matches[0]
+    return moved
+
+
 def command_score(args):
     key = json.loads(Path(args.key).read_text())
     cases = {c["id"]: c for c in load_cases(args.cases)}
+    sources = {packet: squash((Path(args.packets) / f"{packet}.md").read_text()) for packet in key}
+    entries = [entry for path in args.grades for entry in json.loads(Path(path).read_text())]
+    moved = file_under_right_packet(entries, sources)
     grades = {}
-    for path in args.grades:
-        for entry in json.loads(Path(path).read_text()):
-            grades.setdefault(entry["packet"], []).append(entry)
+    for entry in entries:
+        grades.setdefault(entry["packet"], []).append(entry)
     rows, bad_quotes, missing = [], 0, []
     for packet, info in key.items():
-        source = squash((Path(args.packets) / f"{packet}.md").read_text())
+        source = sources[packet]
         for criterion in info["criteria"]:
             votes, bad = checked_votes(packet, criterion, grades.get(packet, []), source)
             bad_quotes += bad
@@ -543,6 +559,8 @@ def command_score(args):
     print(f"\nsplit votes (*): {sum(r['split'] for r in rows)}   passes thrown out for a bad quote: {bad_quotes}   criteria without {args.graders} graders, counted as failed: {len(missing)}")
     if missing:
         print("  " + ", ".join(missing[:20]))
+    if moved:
+        print(f"grades filed under the wrong packet name and moved to the packet their quotes come from: {len(moved)}\n  " + ", ".join(moved))
     return 0
 
 
