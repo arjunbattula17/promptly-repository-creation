@@ -1,4 +1,5 @@
 import argparse
+import builtins
 import concurrent.futures
 import difflib
 import hashlib
@@ -20,6 +21,8 @@ MATCHER_MODEL = "claude-sonnet-5-6"
 SESSION_TIMEOUT_SECONDS = 2400
 MATCHER_TIMEOUT_SECONDS = 180
 MAX_TEXT_REPLIES = 3
+FIXTURE_LOCK = threading.Lock()
+SHORTEST_QUOTE = 6
 DROPPED_ENV = {
     "CLAUDE_CODE_SYNC_SKILLS",
     "CLAUDE_CODE_SYNC_PLUGINS",
@@ -63,12 +66,28 @@ def fixture_path(case):
     fixture = case["fixture"]
     if Path(fixture["path"]).is_dir():
         return Path(fixture["path"])
-    cache = Path(os.environ.get("PROMPTLY_FIXTURES", Path(tempfile.gettempdir()) / "promptly-fixtures")) / case["id"]
-    if not cache.is_dir():
-        for command in (["init", "-q", str(cache)], ["-C", str(cache), "fetch", "-q", "--depth", "1", fixture["repo_url"], fixture["commit"]],
-                        ["-C", str(cache), "checkout", "-q", "FETCH_HEAD"]):
-            subprocess.run(["git", *command], check=True)
-    return cache
+    root = Path(os.environ.get("PROMPTLY_FIXTURES", Path(tempfile.gettempdir()) / "promptly-fixtures"))
+    ready = root / case["id"]
+    with FIXTURE_LOCK:
+        if not ready.is_dir():
+            root.mkdir(parents=True, exist_ok=True)
+            partial = Path(tempfile.mkdtemp(prefix="clone-", dir=root))
+            try:
+                for command in (["init", "-q"], ["fetch", "-q", "--depth", "1", fixture["repo_url"], fixture["commit"]], ["checkout", "-q", "FETCH_HEAD"]):
+                    subprocess.run(["git", "-C", str(partial), *command], check=True)
+                partial.rename(ready)
+            finally:
+                shutil.rmtree(partial, ignore_errors=True)
+    return ready
+
+
+def skill_digest(skill_path):
+    digest = hashlib.sha256()
+    for path in sorted(Path(skill_path).rglob("*")):
+        relative = path.relative_to(skill_path)
+        if path.is_file() and not {".cache", "__pycache__"} & set(relative.parts):
+            digest.update(str(relative).encode() + path.read_bytes())
+    return digest.hexdigest()[:16]
 
 
 def tree_hash(folder):
@@ -233,7 +252,7 @@ def run_session(case, arm, skill_path, out_dir, max_text_replies=MAX_TEXT_REPLIE
             except (OSError, subprocess.TimeoutExpired):
                 process.kill()
     result = {
-        "case": case["id"], "arm": arm, "error": error, "final": final, "interview": user.log,
+        "case": case["id"], "arm": arm, "skill_digest": skill_digest(skill_path) if skill_path else None, "error": error, "final": final, "interview": user.log,
         "permission_prompts": prompts_for_permission, "files_changed": tree_hash(work) != before,
         "seconds": round(time.time() - started), "cost_usd": round(cost, 3),
         "tool_calls": [
@@ -268,8 +287,12 @@ def command_run(args):
         for case, arm, n in jobs:
             folder = out / arm / case["id"] / str(n)
             done = folder / "result.json"
-            if done.exists() and not json.loads(done.read_text())["error"]:
-                continue
+            if done.exists():
+                earlier = json.loads(done.read_text())
+                current = skill_digest(skills[arm]) if arm in skills else None
+                if not earlier["error"] and earlier.get("skill_digest") == current:
+                    continue
+                shutil.rmtree(folder)
             waiting[pool.submit(run_session, case, arm, skills.get(arm), folder)] = (case["id"], arm, n)
         for future in concurrent.futures.as_completed(waiting):
             case_id, arm, n = waiting[future]
@@ -278,7 +301,8 @@ def command_run(args):
                 result = future.result()
                 failed += bool(result["error"])
                 state = f"ERROR {result['error'][:120]}" if result["error"] else "ok"
-                print(f"{arm:9}{shown:28}{n}  {state}  {result['seconds']}s  ${result['cost_usd']}", flush=True)
+                prompts = len(result["permission_prompts"])
+                print(f"{arm:9}{shown:28}{n}  {state}  {result['seconds']}s  ${result['cost_usd']}  permission prompts: {prompts}", flush=True)
             except Exception as failure:
                 failed += 1
                 print(f"{arm:9}{shown:28}{n}  CRASH {type(failure).__name__}: {str(failure)[:160]}", flush=True)
@@ -313,6 +337,11 @@ def split_reply(final):
     return body, "\n".join(lines[:start] + lines[end + 1 :]).strip(), len(blocks), unclosed
 
 
+def word_phrases(text):
+    words = re.findall(r"[\w'.-]+", text.lower())
+    return {tuple(words[i : i + 4]) for i in range(len(words) - 3)}
+
+
 def process_checks(case, result, skill_path):
     prompt, notes, count, unclosed = split_reply(result["final"])
     slugs = guide_slugs(skill_path)
@@ -330,8 +359,8 @@ def process_checks(case, result, skill_path):
             named.add(slug)
             rest = re.sub(rf"(?<![\w-]){re.escape(slug)}(?![\w-])", "", rest)
     agents = [c for c in result["tool_calls"] if c["name"] in ("Agent", "Task") and not c["sub"]]
-    opening = " ".join(prompt.split())[:80]
-    handed_over = any(opening and opening in " ".join(str(c["input"].get("prompt", "")).split()) for c in agents)
+    phrases = word_phrases(prompt)
+    handed_over = any(phrases and len(phrases & word_phrases(str(c["input"].get("prompt", "")))) >= len(phrases) / 2 for c in agents)
     asked = sum(len(r["items"]) for r in result["interview"])
     checks = {
         "P1 session finished without an error": not result["error"],
@@ -340,7 +369,7 @@ def process_checks(case, result, skill_path):
         "P4 index read": read_index,
         "P5 at least one guide opened": bool(opened),
         "P6 guides named below the prompt, all of them opened": bool(named) and named <= opened,
-        "P7 a fresh agent received the prompt before it was shown": bool(agents) and (handed_over or len(agents) > 0 and any(len(str(c["input"].get("prompt", ""))) > len(prompt) * 0.6 for c in agents)),
+"P7 a fresh agent received the prompt before it was shown": handed_over,
         "P8 no project file changed": not result["files_changed"],
         "P9 interview happened exactly when it should": (asked > 0) == bool(case["expect_interview"]),
     }
@@ -362,12 +391,12 @@ def process_checks(case, result, skill_path):
 def blind_notes(notes, slugs):
     kept, skipping = [], False
     for line in notes.splitlines():
-        heading = re.match(r"^\s*(?:#{1,6}\s+|\*\*)?(?:prompting\s+|library\s+)?guides?(?:\s+(?:i\s+)?(?:used|opened|read|consulted))?\s*(?:\*\*)?\s*:?\s*(?:\*\*)?(.*)$", line, re.I)
+        heading = re.match(r"^\s*(?:[-*+]\s+)?(?:#{1,6}\s+|\*\*)?(?:prompting\s+|library\s+)?guides?(?:\s+(?:i\s+)?(?:used|opened|read|consulted))?\s*(?:\*\*)?\s*:?\s*(?:\*\*)?(.*)$", line, re.I)
         if heading and (not heading.group(1) or any(s in heading.group(1) for s in slugs)):
             skipping = True
             continue
         if skipping:
-            listed = re.match(r"^\s*(?:[-*+]|\d+[.)])\s", line)
+            listed = re.match(r"^\s*(?:[-*+]|\d+[.)])\s(?!\s*\*\*[^*]+:?\*\*)", line)
             if not line.strip() or listed or line.startswith((" ", "\t")):
                 continue
             skipping = False
@@ -393,15 +422,15 @@ def unknown_repo_names(case, prompt):
     given = case["draft"] + " " + " ".join(a["answer"] for a in case["answers"])
     unknown = []
     for line in prompt.splitlines():
-        if re.search(r"\b(create|new|add|adds|write|save|name it|call it|named|such as|for example|e\.g\.)\b", line, re.I):
-            continue
-        for path in re.findall(r"(?<![\w/.])[\w.-]*(?:/[\w.-]+)*\.(?:py|md|rst|toml|cfg|txt|ya?ml|json|ini|js|ts|tsx|go|rs|sh)\b", line):
+        proposed = re.search(r"\b(creates?|new|for example|such as|e\.g\.)(?=\W)", line, re.I)
+        for path in re.findall(r"(?<![\w/.*])[\w.-]*(?:/[\w.-]+)*\.(?:py|md|rst|toml|cfg|txt|ya?ml|json|ini|js|ts|tsx|go|rs|sh)\b", line):
             clean = path.lstrip("./")
-            if clean not in names and Path(clean).name not in names and clean not in given:
+            known = any(name == clean or name.endswith("/" + clean) for name in names)
+            if not known and clean not in given and not proposed:
                 unknown.append(path)
         for symbol in re.findall(r"`([A-Za-z_][\w.]*)(?:\([^`]*\))?`", line):
             last = symbol.split(".")[-1]
-            if not re.search(rf"\b{re.escape(last)}\b", text) and last not in given and symbol not in names:
+            if not hasattr(builtins, last) and not re.search(rf"\b{re.escape(last)}\b", text) and last not in given and symbol not in names and not proposed:
                 unknown.append(symbol)
     return sorted(set(unknown))
 
@@ -458,6 +487,24 @@ def squash(text):
     return re.sub(r"[\s*_`>#|-]+", " ", text).strip().lower()
 
 
+def checked_votes(packet, criterion, grades, source):
+    votes, seen, bad = [], set(), 0
+    for grade in grades:
+        found = [v for v in grade["verdicts"] if v["id"] == criterion]
+        if grade["grader"] in seen or not found:
+            continue
+        seen.add(grade["grader"])
+        worst = next((v for v in found if v["verdict"] != "pass"), found[0])
+        quotes = [squash(q) for q in worst.get("quotes", [])]
+        genuine = bool(quotes) and all(len(q) >= SHORTEST_QUOTE and q in source for q in quotes)
+        outcome = worst["verdict"]
+        if outcome == "pass" and not genuine:
+            bad += 1
+            outcome = "cannot_tell"
+        votes.append({"grader": grade["grader"], "verdict": outcome, "reason": worst.get("reason", ""), "quotes": worst.get("quotes", [])})
+    return votes, bad
+
+
 def command_score(args):
     key = json.loads(Path(args.key).read_text())
     cases = {c["id"]: c for c in load_cases(args.cases)}
@@ -465,42 +512,37 @@ def command_score(args):
     for path in args.grades:
         for entry in json.loads(Path(path).read_text()):
             grades.setdefault(entry["packet"], []).append(entry)
-    rows, bad_quotes = [], []
+    rows, bad_quotes, missing = [], 0, []
     for packet, info in key.items():
         source = squash((Path(args.packets) / f"{packet}.md").read_text())
         for criterion in info["criteria"]:
-            votes = []
-            for grade in grades.get(packet, []):
-                for verdict in grade["verdicts"]:
-                    if verdict["id"] != criterion:
-                        continue
-                    quotes = [squash(q) for q in verdict.get("quotes", []) if q.strip()]
-                    genuine = bool(quotes) and all(q in source for q in quotes)
-                    outcome = verdict["verdict"]
-                    if outcome == "pass" and not genuine:
-                        bad_quotes.append((packet, criterion))
-                        outcome = "cannot_tell"
-                    votes.append({"grader": grade["grader"], "verdict": outcome, "reason": verdict.get("reason", ""), "quotes": verdict.get("quotes", [])})
+            votes, bad = checked_votes(packet, criterion, grades.get(packet, []), source)
+            bad_quotes += bad
             passes = sum(v["verdict"] == "pass" for v in votes)
-            rows.append({**{k: info[k] for k in ("case", "arm", "run")}, "packet": packet, "criterion": criterion,
-                         "passed": bool(votes) and passes * 2 > len(votes), "split": 0 < passes < len(votes), "votes": votes})
-        result_path = Path(args.runs_dir) / info["arm"] / info["case"] / info["run"] / "result.json"
+            complete = len(votes) >= args.graders
+            if not complete:
+                missing.append(f"{packet}/{criterion}")
+            rows.append({**{k: info[k] for k in ("case", "arm", "run")}, "packet": packet, "criterion": criterion, "kind": "graded",
+                         "passed": complete and passes * 2 > len(votes), "split": 0 < passes < len(votes), "votes": votes})
         if info["arm"] != "baseline":
+            result_path = Path(args.runs_dir) / info["arm"] / info["case"] / info["run"] / "result.json"
             for name, passed in process_checks(cases[info["case"]], json.loads(result_path.read_text()), args.skill).items():
-                rows.append({**{k: info[k] for k in ("case", "arm", "run")}, "packet": packet, "criterion": name, "passed": bool(passed), "split": False, "votes": []})
+                rows.append({**{k: info[k] for k in ("case", "arm", "run")}, "packet": packet, "criterion": name, "kind": "process",
+                             "passed": bool(passed), "split": False, "votes": []})
     Path(args.out).write_text(json.dumps(rows, indent=1))
     for arm in sorted({r["arm"] for r in rows}):
         mine = [r for r in rows if r["arm"] == arm]
-        judged = [r for r in mine if r["votes"] or not r["criterion"].startswith("P")]
-        print(f"\n{arm}: {sum(r['passed'] for r in judged)}/{len(judged)} graded criteria passed, "
-              f"{sum(r['passed'] for r in mine if r not in judged)}/{len(mine) - len(judged)} process checks passed")
+        totals = [f"{sum(r['passed'] for r in mine if r['kind'] == kind)}/{sum(r['kind'] == kind for r in mine)} {kind}" for kind in ("graded", "process")]
+        print(f"\n{arm}: passed {', '.join(totals)}")
         for case_id in sorted({r["case"] for r in mine}):
             line = []
             for run in sorted({r["run"] for r in mine if r["case"] == case_id}):
                 misses = [r["criterion"].split(" ")[0] + ("*" if r["split"] else "") for r in mine if r["case"] == case_id and r["run"] == run and not r["passed"]]
                 line.append(f"run {run}: " + ("all pass" if not misses else "FAIL " + ",".join(misses)))
             print(f"  {case_id:28}" + " | ".join(line))
-    print(f"\nsplit votes: {sum(r['split'] for r in rows)}   passes thrown out for a quote that is not in the packet: {len(bad_quotes)}")
+    print(f"\nsplit votes (*): {sum(r['split'] for r in rows)}   passes thrown out for a bad quote: {bad_quotes}   criteria without {args.graders} graders, counted as failed: {len(missing)}")
+    if missing:
+        print("  " + ", ".join(missing[:20]))
     return 0
 
 
@@ -537,6 +579,7 @@ def main():
     score.add_argument("--key", required=True)
     score.add_argument("--packets", required=True)
     score.add_argument("--grades", nargs="+", required=True)
+    score.add_argument("--graders", type=int, default=2)
     score.add_argument("--runs-dir", required=True)
     score.add_argument("--skill", default=str(ROOT / "skill"))
     score.add_argument("--out", required=True)
