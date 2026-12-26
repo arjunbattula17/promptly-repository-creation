@@ -69,7 +69,7 @@ This is the default target, in Claude Code, unless the user names another. These
 - Point to the sketch, photo or drawing itself where there is one. Do not describe it in words. [claude-dev-opus-5-6]
 - It checks a lot by default. For a small fix, ask for the affected tests and one full run at the end, and no more. [claude-dev-opus-5-6]
 - It writes briefly. Where nothing may be left out, say that the reader will not see the sources. [model-claude-opus-5-6]
-- For a strict length limit, ask it to aim for about 70% of the maximum. When it edits the user's own text, ask for just under the limit instead. Skip this when the limit is loose, and never add it to a draft that is already complete. [model-claude-opus-5-6]
+- It can run slightly over a length limit. Where the user's limit is strict, say so and have the length counted. Do not add a target of your own. [model-claude-opus-5-6]
 - For web pages and other visuals, ask outright for a polished look, and say who will see it. [model-claude-opus-5-6, claude-dev-opus-5-6]
 - Time estimates assume that the model does the work. If people will, say so. [model-claude-opus-5-6]
 - Thinking depth is set with the effort level, not with wording. Mention it under the prompt only if it matters. [model-claude-effort]

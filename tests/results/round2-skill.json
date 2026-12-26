@@ -1,0 +1,5276 @@
+[
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": false,
+  "split": false,
+  "votes": [
+   {
+    "verdict": "fail",
+    "reason": "The purpose is given only as a meeting. There is no monthly rig repair total and no 24-hour contract limit."
+   },
+   {
+    "verdict": "fail",
+    "reason": "The purpose is given only as a meeting, with no monthly rig repair total and no 24-hour contract limit."
+   }
+  ]
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P10 at most 0 questions",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P11 similarity to the draft at least 0.9 (got 1.00)",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": false,
+  "split": false,
+  "votes": [
+   {
+    "verdict": "fail",
+    "reason": "The purpose is only a meeting. The monthly rig repair total across the wells and the 24-hour contract limit are both missing."
+   },
+   {
+    "verdict": "fail",
+    "reason": "The purpose is given only as a meeting, with no monthly rig repair total and no 24-hour contract limit."
+   }
+  ]
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": false,
+  "split": true,
+  "votes": [
+   {
+    "verdict": "pass",
+    "reason": "The final test well, EUR definition, review of EURs, access to answers and terminal rate are labelled. The coverage rule follows from the requested walkthroughs, exercises and topics."
+   },
+   {
+    "verdict": "fail",
+    "reason": "The minimum of one walkthrough and one exercise per topic, and the plot for every forecast, were not given or accepted by the user and are labelled nowhere."
+   }
+  ]
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P12 every repo file and symbol named in the prompt exists",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P10 at most 0 questions",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": false,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P12 every repo file and symbol named in the prompt exists",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": false,
+  "split": false,
+  "votes": [
+   {
+    "verdict": "fail",
+    "reason": "The rule that exercises must use different wells from the walkthroughs sets the course content. The user neither gave nor accepted it, and neither the prompt nor the notes label it as an assumption."
+   },
+   {
+    "verdict": "fail",
+    "reason": "The rule splitting wells between walkthroughs and exercises, and the required content of each answer, were not given or accepted by the user and are not labelled as assumptions."
+   }
+  ]
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "decline-course-conflict",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P12 every repo file and symbol named in the prompt exists",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P10 at most 0 questions",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": false,
+  "split": false,
+  "votes": [
+   {
+    "verdict": "fail",
+    "reason": "The blank-type hours beside each month and the self-updating formula totals were neither given nor accepted by the user. Neither carries the assumption mark, and the notes list them as changes, not among the unconfirmed points."
+   },
+   {
+    "verdict": "fail",
+    "reason": "The blank-type hours beside each month and the self-updating totals were neither given nor accepted by the user. They carry no assumption label, and the notes list them as changes made, not as unconfirmed."
+   }
+  ]
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": false,
+  "split": true,
+  "votes": [
+   {
+    "verdict": "pass",
+    "reason": "No tool, library or algorithm is fixed. Formula-driven totals describe how the finished workbook must behave, and the page image is the source for the scans."
+   },
+   {
+    "verdict": "fail",
+    "reason": "This requires formulas as the way to build the totals. The user did not ask for it, and it is not marked as an assumption or optional although other defaults are."
+   }
+  ]
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "drilling-reports-ramble",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P12 every repo file and symbol named in the prompt exists",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "small-rename",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P10 at most 0 questions",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P10 at most 0 questions",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P11 similarity to the draft at least 0.9 (got 1.00)",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": false,
+  "split": true,
+  "votes": [
+   {
+    "verdict": "pass",
+    "reason": "The file type, the gate acknowledgement, the silence on numbers and the readers' prior knowledge are marked as assumptions, and the page-fill target is disclosed in the notes as a way of keeping to one page."
+   },
+   {
+    "verdict": "fail",
+    "reason": "The 70% page target is a size threshold the user never gave or accepted. The notes mention it as a change but never label it as an assumption or default, and it is missing from the list of assumptions."
+   }
+  ]
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": false,
+  "split": false,
+  "votes": [
+   {
+    "verdict": "fail",
+    "reason": "The purpose change is explained, but the content change is only described, with no reason for adding the facts or aiming the letter at those worries."
+   },
+   {
+    "verdict": "fail",
+    "reason": "Most changes have a reason, but the content change, including aiming the letter at wells, cattle and gates, is named with no reason that covers it."
+   }
+  ]
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P10 at most 0 questions",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "compressor-memo-complete",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P11 similarity to the draft at least 0.9 (got 1.00)",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": false,
+  "split": false,
+  "votes": [
+   {
+    "verdict": "fail",
+    "reason": "This entry names three changes but gives no reason for any of them."
+   },
+   {
+    "verdict": "fail",
+    "reason": "This bullet names three changes and gives no reason for any of them. It says only that they came after a 'cold read', which the user has not been told about."
+   }
+  ]
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "C9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "3",
+  "criterion": "P12 every repo file and symbol named in the prompt exists",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "pump-failure-one-liner",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "survey-landowner-letter",
+  "arm": "skill",
+  "run": "1",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "G10",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C1",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C2",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C3",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C4",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C5",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C6",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C7",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C8",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "C9",
+  "kind": "graded",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P1 session finished without an error",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P2 exactly one code block, properly closed",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P3 core file read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P4 index read",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P5 at least one guide opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P6 guides named below the prompt, all of them opened",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P7 a fresh agent received the prompt before it was shown",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P8 no project file changed",
+  "kind": "process",
+  "passed": false,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P9 interview happened exactly when it should",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P13 at least one question recommends an answer",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ },
+ {
+  "case": "lasio-depth-interval",
+  "arm": "skill",
+  "run": "2",
+  "criterion": "P12 every repo file and symbol named in the prompt exists",
+  "kind": "process",
+  "passed": true,
+  "split": false
+ }
+]
