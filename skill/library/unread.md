@@ -1,6 +1,6 @@
 # Sources not read
 
-Nothing in the library comes from these pages. Each was asked for or looked relevant, and could not be opened on the date shown. Remove a line once the source has been read and has its own guide.
+Nothing in the library comes from the pages under "Found along the way". Each looked relevant and could not be opened on the date shown. A refresh adds a section "Not re-read at the last refresh" for sources that have a guide but did not open that day; those guides stay as they were on their `read` date. Remove a line once the source has been read and has its own guide.
 
 Every source that the owner of this skill asked for has been read. The chapters of promptingguide.ai were read from the project's own GitHub repository (the guides that start with `dair-`).
 

@@ -73,12 +73,18 @@ def read_guide(path):
         name, separator, value = line.partition(": ")
         if not separator:
             raise ValueError(f"{path.name}: cannot read the header line {line!r}")
-        header[name] = json.loads(value) if value.startswith('"') else value
+        try:
+            header[name] = json.loads(value) if value.startswith('"') else value
+        except ValueError:
+            raise ValueError(f"{path.name}: the value of {name} is not a valid quoted string") from None
     return header, match.group(2)
 
 
 def all_guides():
-    return {path.stem: read_guide(path) for path in sorted(GUIDES.glob("*.md"))}
+    try:
+        return {path.stem: read_guide(path) for path in sorted(GUIDES.glob("*.md"))}
+    except ValueError as failure:
+        sys.exit(f"{failure}. Fix the header, then run this again.")
 
 
 def load_state():
@@ -134,15 +140,16 @@ def digest(text):
 
 def fetch_one(name, url, state):
     known = state.get(name, {})
+    current, latest, change = CACHE / f"{name}.txt", CACHE / f"{name}.new.txt", CACHE / f"{name}.diff"
+    latest.unlink(missing_ok=True)
+    change.unlink(missing_ok=True)
     try:
         text = fetch_text(url)
     except (urllib.error.URLError, ValueError, OSError) as failure:
         reason = getattr(failure, "reason", None) or failure
         return name, "failed", f"{url}  {reason}"
-    current, latest, change = CACHE / f"{name}.txt", CACHE / f"{name}.new.txt", CACHE / f"{name}.diff"
     latest.write_text(text, encoding="utf-8")
     if known.get("sha256") == digest(text):
-        change.unlink(missing_ok=True)
         return name, "same", str(latest)
     if not known.get("sha256"):
         return name, "first", str(latest)

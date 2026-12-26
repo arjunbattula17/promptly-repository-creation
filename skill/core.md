@@ -50,12 +50,12 @@ Read on every run. Names in brackets are guides in `library/guides/` that the ru
 
 ## Building something: research, then a plan [User]
 
-For an app, site, interface, feature, script or tool, have the prompt say, before any code is written:
+For an app, site, interface, feature, script or tool, though not for a bug fix, have the prompt say, before any code is written:
 
-1. Read the user's files and the code the work touches. Then look at what exists, in proportion to the job: for a small feature, the project's own code and docs are enough; for something new, two or three open-source projects or established methods and the official docs of anything it may rely on. Check the license and recent activity before reusing anything.
-2. Use the tools already connected. Ask before adding one that runs code on the user's machine, needs a login, costs money, can write or send, or would see private data.
-3. Ask about any open decision that would change the result, with a recommendation.
-4. Show a short plan with the goal, scope, exclusions, approach and sources, and wait for the go-ahead.
+1. Read the user's files and the code the work touches. Then look at what exists, in proportion to the job: for a small feature, the project's own code and docs are enough; for something new, two or three open-source projects or established methods and the official docs of anything it may rely on. Stop when another search is unlikely to change the recommendation. Check the license and recent activity before reusing anything.
+2. Use the tools already connected, and add one only if it clearly improves the result. Ask before adding one that runs code on the user's machine, needs a login, costs money, can write or send, or would see private data.
+3. Keep facts (with their source), decisions for the user, and unknowns apart. Ask about each decision that would change the result, the most consequential first, with a recommendation.
+4. Show a short plan with the goal, scope, exclusions, approach, tools and sources, and wait for the go-ahead.
 
 Then finish the job, settle small reversible details alone, and end with what was built, what was checked and what is still uncertain. Leave all of this out for a small, clear edit.
 
@@ -68,7 +68,7 @@ This is the default target, in Claude Code, unless the user names another. These
 - Point to the sketch, photo or drawing itself where there is one. Do not describe it in words. [claude-dev-opus-5-6]
 - It checks a lot by default. For a small fix, ask for the affected tests and one full run at the end, and no more. [claude-dev-opus-5-6]
 - It writes briefly. Where nothing may be left out, say that the reader will not see the sources. [model-claude-opus-5-6]
-- For a strict length limit, ask it to aim for about 70% of the maximum. Skip this when the limit is loose, and never add it to a draft that is already complete. [model-claude-opus-5-6]
+- For a strict length limit, ask it to aim for about 70% of the maximum. When it edits the user's own text, ask for just under the limit instead. Skip this when the limit is loose, and never add it to a draft that is already complete. [model-claude-opus-5-6]
 - For web pages and other visuals, ask outright for a polished look, and say who will see it. [model-claude-opus-5-6, claude-dev-opus-5-6]
 - Time estimates assume that the model does the work. If people will, say so. [model-claude-opus-5-6]
 - Thinking depth is set with the effort level, not with wording. Mention it under the prompt only if it matters. [model-claude-effort]

@@ -1,9 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
+unset CDPATH
 
 source_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/skill"
 target="$HOME/.claude/skills/promptly"
 
+if [[ ! -f "$source_dir/SKILL.md" ]]; then
+  echo "No skill found in $source_dir. Run install.sh from the repository itself, not through a link." >&2
+  exit 1
+fi
 mkdir -p "$(dirname "$target")"
 if [[ -L "$target" && "$(readlink "$target")" == "$source_dir" ]]; then
   echo "Already installed: $target"
